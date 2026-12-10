@@ -1504,6 +1504,21 @@
     },
     {
       "module": "macro-economy",
+      "name": "econ.get_factors",
+      "callable": "econ.get_factors",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "get_factors",
+      "anchors": [
+        "rqdata-API-econ-get_factors",
+        "rqdata-API-econ-get_factors-param",
+        "rqdata-API-econ-get_factors-return",
+        "rqdata-API-econ-get_factors-example"
+      ],
+      "notice": "原官方文档将此接口标记为“即将废弃”；当前 Skill 保留其调用说明。"
+    },
+    {
+      "module": "macro-economy",
       "name": "econ.fiscal_indicators",
       "callable": "econ.fiscal_indicators",
       "package": "rqdatac",
@@ -3289,7 +3304,6 @@
     }
   ],
   "excluded_apis": {
-    "econ.get_factors": "原官方 API 文档标题明确标注“即将废弃”。",
     "fund.get_etf_cash_components": "原官方 API 文档标题明确标注“即将废弃”。",
     "fund.get_etf_components": "原官方 API 文档标题明确标注“即将废弃”。"
   }

@@ -244,12 +244,13 @@
 
 ## 宏观经济
 
-[模块索引](api/macro-economy/index.md)（25 个接口）
+[模块索引](api/macro-economy/index.md)（26 个接口）
 
 | API | 用途 |
 | --- | --- |
 | [econ.get_reserve_ratio](api/macro-economy/econ.get_reserve_ratio.md) | 获取存款准备金率 |
 | [econ.get_money_supply](api/macro-economy/econ.get_money_supply.md) | 获取货币供应量信息 |
+| [econ.get_factors](api/macro-economy/econ.get_factors.md) | 获取宏观因子数据。 |
 | [econ.fiscal_indicators](api/macro-economy/econ.fiscal_indicators.md) | 获取财政/公告预算/社保基金指标数据 |
 | [econ.trade_fx](api/macro-economy/econ.trade_fx.md) | 获取进出口/外汇/外债指标数据 |
 | [econ.money_market_fixed_income](api/macro-economy/econ.money_market_fixed_income.md) | 获取利率/收益率曲线/公开市场指标数据 |

@@ -1,6 +1,6 @@
 # ricequant-skills
 
-Skills developed by RiceQuant for use with Claude Code.
+RiceQuant 开发的量化数据查询与研究分析 Skills，适用于 Hermes 等支持 Skill 的 AI Agent。
 
 ## 目录结构
 
@@ -101,6 +101,8 @@ python -m unittest discover -s tests -p 'test_rqdata*.py'
 路径指向包含 `__init__.py` 的包目录。`tools/rqdata_api_catalog.json` 明确收录的接口、模块、源码文件和函数符号，不自动扩充全部 SDK 导出。源码 docstring 改好后重新生成；新增接口时更新清单。WebSocket 订阅、雪球、分级基金及标记为 deprecated/即将废弃的 API 不在当前范围。官网已标记但源码尚未标记的废弃接口记入 `excluded_apis`；源码新增接口级 deprecated 标记时，生成器报错，维护者需先移出清单。参数或返回字段的 deprecated 标记不导致整个 API 被排除。
 
 命名空间迁移前的旧入口也属于排除范围，例如 `get_consensus_indicator` → `consensus.get_indicator`、`get_future_contracts` → `futures.get_contracts`。生成器检查源码 `export_as_api(deprecated(...), name=...)` 别名声明，禁止将旧入口映射回底层新函数后误收录；正文中的旧别名引用按声明改为新名称，历史链接锚点仍保留。
+
+当前明确保留 `econ.get_factors` 作为例外，并通过清单的 `notice` 在 API 页面注明原文档的“即将废弃”状态。
 
 生成文件位于 `skills/basic/rqdata-python/references/api/`，入口为 `references/api-index.md`。`references/api-manifest.json` 记录源码路径、符号、行号、文件哈希及 docstring 哈希，不保存维护机器的绝对路径。所有源码和共享引用预检通过后才写入；缺包、缺函数、缺 docstring 或共享资料时报错，保留现有文档。签名保留源码默认值，港股页面另提示显式传入 `market='hk'`。按当前文档策略隐藏 `expect_df` 和核心 `get_dividend.adjusted` 兼容参数。
 

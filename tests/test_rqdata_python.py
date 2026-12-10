@@ -359,7 +359,8 @@ class ShippedDocumentationTests(unittest.TestCase):
         names={api['name'] for api in manifest['apis']}
         self.assertTrue({'convertible.rating','convertible.get_latest_rating'} <= names)
         self.assertNotIn('LiveMarketDataClient',names)
-        self.assertFalse({'econ.get_factors','fund.get_etf_components','fund.get_etf_cash_components',
+        self.assertIn('econ.get_factors',names)
+        self.assertFalse({'fund.get_etf_components','fund.get_etf_cash_components',
                           'get_consensus_indicator','get_consensus_price','get_dominant_future',
                           'get_future_contracts','future_commission_margin','get_future_member_rank'} & names)
         for api in manifest['apis']:

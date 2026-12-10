@@ -6,6 +6,7 @@
 | --- | --- |
 | [econ.get_reserve_ratio](econ.get_reserve_ratio.md) | 获取存款准备金率 |
 | [econ.get_money_supply](econ.get_money_supply.md) | 获取货币供应量信息 |
+| [econ.get_factors](econ.get_factors.md) | 获取宏观因子数据。 |
 | [econ.fiscal_indicators](econ.fiscal_indicators.md) | 获取财政/公告预算/社保基金指标数据 |
 | [econ.trade_fx](econ.trade_fx.md) | 获取进出口/外汇/外债指标数据 |
 | [econ.money_market_fixed_income](econ.money_market_fixed_income.md) | 获取利率/收益率曲线/公开市场指标数据 |

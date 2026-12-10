@@ -2,7 +2,7 @@
   "format": 2,
   "builder": "tools/build_rqdata_docs.py",
   "source_kind": "python_ast_docstrings",
-  "catalog_sha256": "96cf4ddf3bc294a60a928193d649abf92bf109eac7a94bb0c921242c222f5984",
+  "catalog_sha256": "1c19b6745d898aa6abdbb02b046232384245fdab9ba4ecf567f13dd3b63bacb8",
   "source_hashes": {
     "rqdatac/services/consensus.py": "10f042ced8dc23f3d9b768e27c662e3e4f44f69de6a8c8ce33d0fe4bfb3e69e3",
     "rqdatac_news/api.py": "e11a0d27607a81161460477bd1cfd8385e57a82e1679c04351af6f73c2e30371",
@@ -28,7 +28,7 @@
     "rqdatac/services/financial.py": "3b7636d19af9a0841f56bae4377b079c79a2a66e848f8016318360ceade3c6cf",
     "rqdatac/services/concept.py": "fcca61d67561f5cd37054856441c008a9393f4903d87f2516aba44d0e6243448"
   },
-  "api_count": 235,
+  "api_count": 236,
   "apis": [
     {
       "module": "alternative-data",
@@ -2604,6 +2604,31 @@
       "source_sha256": "712e8e5958f15cc46fba1b0145111b3727656519ee35e235d24c7f8a65d5bc4e",
       "docstring_sha256": "bfe8e9de46a4c0255a8d043abc343224bdd2f235a683862d0af0ae87500f789f",
       "topics": []
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.get_factors",
+      "callable": "econ.get_factors",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "get_factors",
+      "anchors": [
+        "rqdata-API-econ-get_factors",
+        "rqdata-API-econ-get_factors-param",
+        "rqdata-API-econ-get_factors-return",
+        "rqdata-API-econ-get_factors-example"
+      ],
+      "notice": "原官方文档将此接口标记为“即将废弃”；当前 Skill 保留其调用说明。",
+      "path": "api/macro-economy/econ.get_factors.md",
+      "description": "获取宏观因子数据。",
+      "signature": "econ.get_factors(factors, start_date, end_date, market='cn')",
+      "line": 20,
+      "end_line": 70,
+      "source_sha256": "712e8e5958f15cc46fba1b0145111b3727656519ee35e235d24c7f8a65d5bc4e",
+      "docstring_sha256": "478726b8e5b32aa4bff1d1a0713d6e176363922c292fa4be048be162bf06f4c7",
+      "topics": [
+        "factors/index.md"
+      ]
     },
     {
       "module": "macro-economy",

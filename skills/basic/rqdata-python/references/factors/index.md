@@ -50,7 +50,7 @@ rg -F -- 'pe_ratio_ttm' "<SKILL_DIR>/references/factors/financial-factors.jsonl"
 
 这些是官方 Excel 中列出的基础字段和衍生指标，**不是 get_all_factor_names 返回的全部字段展开结果**：没有额外生成各基础字段的 `_mrq_n`、`_ttm_n`、`_lyr_n` 组合，也不包含技术指标、alpha101/191。需要确切可用字段时，可通过 CLI 的 `call get_all_factor_names` 核实；不因字段命名规则自行假设字段存在。
 
-宏观清单来自原 `econ.get_factors` 文档所附官方文件；该接口标记为即将废弃，已从 Skill 的 API 列表排除，清单独立保留。清单不代表每个指标在所有宏观 API 中均可使用，需核对具体接口。
+宏观清单来自 [econ.get_factors](../api/macro-economy/econ.get_factors.md) 文档所附官方文件；该接口原文档标记为即将废弃，当前仍保留调用说明。清单不代表每个指标在所有宏观 API 中均可使用，需核对具体接口。
 
 ## 原始下载文件
 

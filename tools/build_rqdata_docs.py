@@ -271,8 +271,10 @@ def build(roots, skill=DEFAULT_SKILL, catalog=DEFAULT_CATALOG):
         market_note = '港股查询须显式传入 `market=\'hk\'`；下方签名保留源码默认值。\n\n' if e['module']=='stock-hk' and any(a.arg=='market' for a in node.args.args) else ''
         anchors = ''.join(f'<a id="{a}"></a>\n' for a in e.get('anchors',[]))
         related_text = '相关资料：'+' · '.join(f'[{LABELS[p]}](../../{p})' for p in links)+'\n\n' if links else ''
+        notice = e.get('notice', '')
+        notice = notice+'\n\n' if notice else ''
         outputs[destination] = (f'# {e["name"]}\n\n'+anchors+f'\n模块：{MODULES[e["module"]]}。来源：`{key}` 中的 `{e["symbol"]}`（第 {node.lineno} 行）。\n\n'
-                                +related_text+package_note+market_note+'```python\n'+signature+'\n```\n\n'+render_docstring(doc,destination,aliases))
+                                +related_text+notice+package_note+market_note+'```python\n'+signature+'\n```\n\n'+render_docstring(doc,destination,aliases))
         pages.append({**e,'path':destination,'description':summary,'signature':signature,'line':node.lineno,
                       'end_line':node.end_lineno,'source_sha256':sources[key],
                       'docstring_sha256':hashlib.sha256(doc.encode()).hexdigest(),'topics':links})
