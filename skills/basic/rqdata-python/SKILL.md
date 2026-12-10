@@ -1,47 +1,97 @@
 ---
 name: rqdata-python
-description: "RQData数据API使用指南。当需要查询RQData数据接口、获取金融数据时使用。支持A股、港股、期货、期权、指数、基金、可转债等市场数据查询，包含HTTP API和Python API文档。"
+description: RQData 查询与分析：一次性查询优先 CLI，Python 脚本按本地 API 文档运行。
+metadata:
+  version: "1.0.0"
 ---
 
-# rqdata-python
+# RQData 查询与脚本分析
 
-每次skill使用前，执行`python ~/.claude/skills/rqdata-python/scripts/init_skill.py`。如果返回RQData license不可用，则提示用户`需正确安装rqsdk，配置许可证，或者问题应联系RQData技术支持获得帮助`，终止skill的使用
+先选择适合任务的执行方式，再查对应接口文档。不要为一次简单查询先生成 Python 脚本、构建索引或执行登录检查。
 
-## 使用方法
+## When to Use
 
-### 查找API接口
+通过 RQData 查询股票、期货、期权、指数、基金、可转债或宏观数据，编写 rqdatac 分析脚本，或排查接口调用问题时使用。
 
-1. 确定所需API文档：在`cache/api_doc_index.md`中grep需要的API文档，示例：Grep `宏观|GDP` on `cache/api_doc_index.md`的结果显示满足GDP宏观数据查询需求的API文档是`macro-economy.md`
+## 合约代码格式
 
-2. 确定所需API接口：在`cache/api_index/{API文档名}_index.md`中grep所需API接口。API索引文件中每行表一个API接口的API Name、Description、Line Range，确定匹配API接口的行号List Range，阅读API接口开始的50行来获取API接口定义，如果50行不够多阅读更多行。示例：Grep `宏观|GDP` on `cache/api_index/macro-economy_index.md`的结果显示满足GDP宏观数据查询需求的API接口是`econ.get_factors`，行号范围是87-131，阅读`cache/api_index/macro-economy.md`的第87到87+50行获得API定义
-    - 注意也许需要调用多个API接口来满足需求，所以可能需要定位多个API接口
+查询使用米筐 `order_book_id`，保留数字代码的前导零。常见格式如下：
 
-3. 若以上步骤没有定位到API接口，才尝试在`cache`中搜索
+| 类型 | 格式与示例 |
+| --- | --- |
+| 上交所股票 | 六位代码 + `.XSHG`，如 `600519.XSHG` |
+| 深交所股票 | 六位代码 + `.XSHE`，如 `000001.XSHE` |
+| 北交所股票 | 六位代码 + `.BJSE`，保留原证券代码及前导零 |
+| 港交所股票 | 五位代码 + `.XHKG`，如 `00700.XHKG`；通常同时指定 `market='hk'`，以接口定义为准 |
+| 场内 ETF 的通用行情查询 | 使用交易所后缀，如 `510050.XSHG`、`159915.XSHE` |
+| 基金专属 `fund.*` 接口 | 通常使用不带交易所后缀的基金代码，如 `000001`、`159001`；历史转型代码等特殊格式沿用接口返回值，不把此规则套到 ETF 通用行情接口 |
+| 指数 | 使用该指数实际标识，如 `000300.XSHG`；米筐特色指数如 `866002.RI`，不统一改成股票交易所后缀 |
+| 期货具体合约 | 大写品种 + 四位年月，如 `IF1608`；郑商所原始三位年月需使用米筐补齐后的代码，如 `CF701` 对应 `CF1701`，世纪/年份含糊时查询确认 |
+| 期货连续序列 | 品种 + `88`、`888`、`889`、`88A2` 或 `99`，如 `IF88`；它们与具体到期合约不同，需明确主力、次主力、复权或指数连续口径 |
+| 商品期权 | 大写品种 + 四位年月 + `C`/`P` + 行权价，如 `M1901C2500`；米筐格式去掉交易所原始代码中的连字符 |
+| ETF 期权 | 使用实际数字合约代码，如历史合约 `10000615`；不使用 `510050C1612M02050` 这类合约简称替代代码 |
 
-### 应使用真实资产代码
+- `underlying_symbol`（如 `IF`、`CU`）表示品种，不能与具体合约 `order_book_id` 混用。例子仅解释格式，历史合约不代表当前仍可交易。
+- 用户已明确资产类型、交易所和代码时可按上述规则规范化，无需仅为补后缀拉取整个资产列表；`.SH`/`.SZ` 等外部格式在交易所明确时对应转换为 `.XSHG`/`.XSHE`。不按裸数字猜交易所或资产类型，例如 `000001` 可能表示不同资产。
+- 格式正确不等于合约存在或在查询日有效。名称含糊、市场不明或需要筛选真实历史合约时再查询；其余交易所、特殊标识和代码复用沿用接口返回值，不自行拼接。
 
-- 如果API参数涉及到资产代码（例如股票代码，期货代码，期权代码等），**强制**获取真实的资产代码：
-  - 推断资产类型，资产名称（或资产代码），市场名称
-  - 如果是查询期权合约代码请参考`references/options_contract_query.md`
-  - 如果是查询期货合约代码请参考`references/futures_contract_query.md`
-  - 如果是查询其他类型资产代码参考`references/common_asset_code_query.md`
+## Procedure
 
-### 其他注意事项
+### 1. 选择 CLI 或 Python
 
-- 如果API参数涉及到宏观因子名称，查询宏观因子名称参考`cache/api_docs/macro_factor_names.csv`
-- 调用RQData API前必须调用`rqdatac.init()`来初始化
-- **禁止**阅读`scripts`中的源代码
-- 当遇到使用问题的时候，参考`references/pitfall.md`了解常见错误使用陷阱
+| 任务 | 执行方式 |
+| --- | --- |
+| 一次性查行情、合约信息、交易日、宏观指标，或直接导出数据 | 优先 `rqdata-cli`（命令名 `rqdata`） |
+| 编写/运行 Python 脚本、多接口组合、批量循环、pandas 分析、重复执行的研究任务 | 使用 `rqdatac` |
+| 仅查文档或生成代码 | 无需登录或实际请求数据 |
 
-## Skil执行示例
+- CLI 路径：读 [references/cli.md](references/cli.md)。简单查询可用 `rqdata call <HTTP方法名> --payload '{...}'` 调用任意服务端支持的 API，参数原样发送，按本地 API 文档确认；专用命令则按自身 `--schema` 确认参数。
+- Python 路径：按下面步骤定位文档和执行脚本。
+- 用户明确指定工具时遵循其选择。CLI 不可用、HTTP 服务端未提供所需接口或需要 Python 本地能力时，可使用已有的 rqdatac 环境；说明回退原因，不自动安装/升级全局依赖。
+- 涉及财务指标、财务计算、历史选股或回测时，读取 [财务指标口径要点](references/financial-conventions.md)。该文件集中维护，不需要每次查官网重建公共说明；CLI 和 Python 路径均适用。
+- 涉及期货、连续序列或夜盘时，读取 [期货数据口径要点](references/futures-conventions.md)。
+- 涉及行情复权、Tick/分钟统计、停牌、基金或跨市场数据时，读取 [行情与市场数据口径](references/market-data-conventions.md)。
+- 查询 bar/tick 字段含义、类型或盘口格式时，读取共享的 [Bar/Tick 行情字段](references/market-data-fields.md)；各 API 只保留返回结构及特有差异。
+- 涉及期权查询或分析时，读取 [期权查询与数据口径要点](references/options-conventions.md)，核对合约标识、分红调整、历史行权价和乘数；CLI 和 Python 路径均适用。
 
-用户prompt：`请为我展示近几年的中国的存款准备金率`
+### 2. 沿用现有配置，不做例行登录检查
 
-Agent执行步骤：
+- 需要检查配置时，先看实际执行进程中的 `RQDATAC2_CONF` / `RQDATAC_CONF` 是否存在，具体解析和优先级交给 CLI/SDK；不自行拆分 URI，也不打印变量值。这些配置可能包含许可证或密码。
+- 沿用宿主与用户已有配置，不引入额外用户名/密码变量，不覆盖服务器地址。终端已配置但桌面进程不可见时，检查环境继承；远程/Docker 任务检查实际执行端。
+- 已知配置可用时直接查询，不在每次 Skill 加载、每轮对话或每次 API 调用前运行登录检查、`auth status` 或探测查询。
+- 实际请求出现认证问题、首次配置排障或用户明确要求检查时，再做诊断。可用 `python "<SKILL_DIR>/scripts/inspect_env.py"` 仅检查解释器、依赖和两个变量的有无，不联网、不回显配置值；缺失不等于许可证无效。
+- 不索取用户把许可证粘贴进聊天；错误信息中若有配置 URI 或凭证，先脱敏。
 
-1. 强制执行skill初始化脚本
-2. `存款准备金率`是宏观数据，根据api_doc_index.md，应在`macro-economy.md`中查找API
-3. 使用`macro-economy_index.md`快速定位满足需求的API接口为`econ.get_reserve_ratio`，行范围87-131
-4. 使用read工具读取`macro-economy.md`中读取接口头50行（第87到87+50行）
-5. 从read工具返回中获取API定义和参数信息
-6. 让我开始编写代码
+### 3. 本地文档与 Python 执行环境
+
+- 使用应用指定的分析 Python；否则使用用户项目已配置的解释器。本文的 `python` 应替换为该解释器路径，含空格时引用。
+- `SKILL_DIR` 从技能加载信息取得，不假定在 `~/.claude` 下。Hermes 可使用 `${HERMES_SKILL_DIR}`；下列 `"<SKILL_DIR>/..."` 是待替换的路径占位符。
+
+本 Skill 已携带由 SDK 源码签名和 docstring 生成的静态 Python API 文档。直接读取，无需初始化、下载、检查过期或生成索引：
+
+1. 在 [Python API 索引](references/api-index.md) 中搜索接口名、中文需求或模块。
+2. 根据索引直接读取 `references/api/<模块>/<接口>.md`。同名接口按模块区分，按资产和市场选择；不要把港股说明套到 A 股。
+3. API 文件包含签名、参数、返回结构和示例；共享行情字段、因子和财务指标目录通过链接单独读取。文档省略 expect_df 等保留兼容参数，返回结构按默认 DataFrame 方式说明。
+4. 缺少接口时可进一步查官方文档，并明确本地文档未覆盖。不要自行补写或修改随包文档；Skill 更新由宿主或维护者发布的新版本提供。本地 API 文档可用于通用 call 的参数参考；专用 CLI 命令仍以自身 schema 为准。
+
+资产或因子名称不明确时按需读取：
+
+- [资产列表与 rg 检索](references/common_asset_code_query.md)：CLI 按需初始化 JSONL，Agent 用 rg/grep 搜索名称、简称或代码；不传日期以保留已退市合约，24 小时内复用。完整且无歧义的代码无需拉取整张表。
+- [期货合约](references/futures_contract_query.md)：区分具体合约、主力合约、连续合约。
+- [期权查询与口径](references/options-conventions.md)：确认标的、真实合约及调整后的历史属性。
+- 宏观与财务因子名称：使用 [本地因子清单](references/factors/index.md)，用 rg/grep 检索 JSONL 中的名称、说明或公式；清单与原始 Excel 已随 Skill 发布，无需下载或转换。具体参数仍查对应 API 文档。
+
+### 4. 执行与交付
+
+- 确认标的、市场、日期、频率、字段、复权口径；合理默认值应说明。历史任务使用当时有效的资产及成分，避免今日列表造成幸存者偏差。
+- Python 脚本在独立子进程中执行，每个新查询进程调用一次 `rqdatac.init()`，让 SDK 读取已有配置；同一进程初始化后复用，不在循环中反复初始化。**初始化是脚本正常运行的一部分，不需要另起进程先验证登录。** 见 [references/runtime.md](references/runtime.md)。
+- 按任务所需范围直接查询；大批量工作可先小批验证返回结构，但不额外发送例行认证请求。认证、权限、参数错误先定位原因，网络错误有限重试。
+- 大结果写入用户工作目录，返回预览、行数、字段、单位、时间范围、复权口径及文件位置。数据结果不写入 Skill 目录。
+
+## Pitfalls
+
+异常处理见 [references/pitfall.md](references/pitfall.md)。辅助源码和参考文件仅在需要时读取。
+
+## Verification
+
+核对实际代码、日期范围、频率、字段、单位及空值。空结果不能解释为零或停牌；只生成代码时说明未执行，查询失败时明确数据缺口。

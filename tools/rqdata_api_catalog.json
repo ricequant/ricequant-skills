@@ -1,0 +1,3296 @@
+{
+  "format": 1,
+  "apis": [
+    {
+      "module": "alternative-data",
+      "name": "consensus.get_comp_indicators",
+      "callable": "consensus.get_comp_indicators",
+      "package": "rqdatac",
+      "source": "services/consensus.py",
+      "symbol": "get_comp_indicators",
+      "anchors": [
+        "rqdata-API-get_consensus_comp_indicators",
+        "rqdata-API-get_consensus_comp_indicators-params",
+        "rqdata-API-get_consensus_comp_indicators-return",
+        "rqdata-API-get_consensus_comp_indicators-example"
+      ]
+    },
+    {
+      "module": "alternative-data",
+      "name": "consensus.get_indicator",
+      "callable": "consensus.get_indicator",
+      "package": "rqdatac",
+      "source": "services/consensus.py",
+      "symbol": "get_indicator",
+      "anchors": [
+        "rqdata-API-consensus-get_indicator",
+        "rqdata-API-consensus-get_indicator-params",
+        "rqdata-API-consensus-get_indicator-return",
+        "rqdata-API-consensus-get_indicator-example"
+      ]
+    },
+    {
+      "module": "alternative-data",
+      "name": "consensus.get_price",
+      "callable": "consensus.get_price",
+      "package": "rqdatac",
+      "source": "services/consensus.py",
+      "symbol": "get_price",
+      "anchors": [
+        "rqdata-API-get_consensus_price",
+        "rqdata-API-get_consensus_price-params",
+        "rqdata-API-get_consensus_price-return",
+        "rqdata-API-get_consensus_price-example"
+      ]
+    },
+    {
+      "module": "alternative-data",
+      "name": "consensus.get_industry_rating",
+      "callable": "consensus.get_industry_rating",
+      "package": "rqdatac",
+      "source": "services/consensus.py",
+      "symbol": "get_industry_rating",
+      "anchors": [
+        "rqdata-API-get_consensus_industry_rating",
+        "rqdata-API-get_consensus_industry_rating-params",
+        "rqdata-API-get_consensus_industry_rating-return",
+        "rqdata-API-get_consensus_industry_rating-example"
+      ]
+    },
+    {
+      "module": "alternative-data",
+      "name": "consensus.get_market_estimate",
+      "callable": "consensus.get_market_estimate",
+      "package": "rqdatac",
+      "source": "services/consensus.py",
+      "symbol": "get_market_estimate",
+      "anchors": [
+        "rqdata-API-get_consensus_market_estimate",
+        "rqdata-API-get_consensus_market_estimate-params",
+        "rqdata-API-get_consensus_market_estimate-return",
+        "rqdata-API-get_consensus_market_estimate-example"
+      ]
+    },
+    {
+      "module": "alternative-data",
+      "name": "consensus.get_security_change",
+      "callable": "consensus.get_security_change",
+      "package": "rqdatac",
+      "source": "services/consensus.py",
+      "symbol": "get_security_change",
+      "anchors": [
+        "rqdata-API-get_security_change",
+        "rqdata-API-get_security_change-params",
+        "rqdata-API-get_security_change-return",
+        "rqdata-API-get_security_change-example"
+      ]
+    },
+    {
+      "module": "alternative-data",
+      "name": "consensus.get_expect_appr_exceed",
+      "callable": "consensus.get_expect_appr_exceed",
+      "package": "rqdatac",
+      "source": "services/consensus.py",
+      "symbol": "get_expect_appr_exceed",
+      "anchors": [
+        "rqdata-API-get_expect_appr_exceed",
+        "rqdata-API-get_expect_appr_exceed-params",
+        "rqdata-API-get_expect_appr_exceed-return",
+        "rqdata-API-get_expect_appr_exceed-example"
+      ]
+    },
+    {
+      "module": "alternative-data",
+      "name": "consensus.get_expect_prob",
+      "callable": "consensus.get_expect_prob",
+      "package": "rqdatac",
+      "source": "services/consensus.py",
+      "symbol": "get_expect_prob",
+      "anchors": [
+        "rqdata-API-get_expect_prob",
+        "rqdata-API-get_expect_prob-params",
+        "rqdata-API-get_expect_prob-return",
+        "rqdata-API-get_expect_prob-example"
+      ]
+    },
+    {
+      "module": "alternative-data",
+      "name": "consensus.get_factor",
+      "callable": "consensus.get_factor",
+      "package": "rqdatac",
+      "source": "services/consensus.py",
+      "symbol": "get_factor",
+      "anchors": [
+        "consensus-API-get_factor",
+        "consensus-API-get_factor-params",
+        "consensus-API-get_factor-return",
+        "consensus-API-get_factor-example"
+      ]
+    },
+    {
+      "module": "alternative-data",
+      "name": "consensus.get_analyst_momentum",
+      "callable": "consensus.get_analyst_momentum",
+      "package": "rqdatac",
+      "source": "services/consensus.py",
+      "symbol": "get_analyst_momentum",
+      "anchors": [
+        "rqdata-API-get_analyst_momentum",
+        "rqdata-API-get_analyst_momentum-params",
+        "rqdata-API-get_analyst_momentum-return",
+        "rqdata-API-get_analyst_momentum-example"
+      ]
+    },
+    {
+      "module": "alternative-data",
+      "name": "news.get_stock_news",
+      "callable": "news.get_stock_news",
+      "package": "rqdatac_news",
+      "source": "api.py",
+      "symbol": "get_stock_news",
+      "anchors": [
+        "rqdata-API-news_get_stock_news",
+        "rqdata-API-news_get_stock_news-params",
+        "rqdata-API-news_get_stock_news-return",
+        "rqdata-API-news_get_stock_news-example"
+      ]
+    },
+    {
+      "module": "alternative-data",
+      "name": "esg.get_rating",
+      "callable": "esg.get_rating",
+      "package": "rqdatac_esg",
+      "source": "api.py",
+      "symbol": "get_rating",
+      "anchors": [
+        "rqdata-API-esg_get_rating",
+        "rqdata-API-esg_get_rating-params",
+        "rqdata-API-esg_get_rating-return",
+        "rqdata-API-esg_get_rating-example"
+      ]
+    },
+    {
+      "module": "convertible-mod",
+      "name": "convertible.all_instruments",
+      "callable": "convertible.all_instruments",
+      "package": "rqdatac",
+      "source": "services/convertible.py",
+      "symbol": "all_instruments",
+      "anchors": [
+        "rqdata-API-convertible-all_instruments",
+        "rqdata-API-convertible-all_instruments-params",
+        "rqdata-API-convertible-all_instruments-return",
+        "rqdata-API-convertible-all_instruments-example-params"
+      ]
+    },
+    {
+      "module": "convertible-mod",
+      "name": "convertible.instruments",
+      "callable": "convertible.instruments",
+      "package": "rqdatac",
+      "source": "services/convertible.py",
+      "symbol": "instruments",
+      "anchors": [
+        "rqdata-API-convertible-instruments",
+        "rqdata-API-convertible-instruments-params",
+        "rqdata-API-convertible-instruments-return",
+        "rqdata-API-convertible-instruments-example-params"
+      ]
+    },
+    {
+      "module": "convertible-mod",
+      "name": "convertible.get_conversion_price",
+      "callable": "convertible.get_conversion_price",
+      "package": "rqdatac",
+      "source": "services/convertible.py",
+      "symbol": "get_conversion_price",
+      "anchors": [
+        "rqdata-API-convertible-get_conversion_price",
+        "rqdata-API-convertible-get_conversion_price-params",
+        "rqdata-API-convertible-get_conversion_price-return",
+        "rqdata-API-convertible-get_conversion_price-example-params"
+      ]
+    },
+    {
+      "module": "convertible-mod",
+      "name": "convertible.get_conversion_info",
+      "callable": "convertible.get_conversion_info",
+      "package": "rqdatac",
+      "source": "services/convertible.py",
+      "symbol": "get_conversion_info",
+      "anchors": [
+        "rqdata-API-convertible-get_conversion_info",
+        "rqdata-API-convertible-get_conversion_info-params",
+        "rqdata-API-convertible-get_conversion_info-return",
+        "rqdata-API-convertible-get_conversion_info-example"
+      ]
+    },
+    {
+      "module": "convertible-mod",
+      "name": "convertible.get_call_info",
+      "callable": "convertible.get_call_info",
+      "package": "rqdatac",
+      "source": "services/convertible.py",
+      "symbol": "get_call_info",
+      "anchors": [
+        "rqdata-API-convertible-get_call_info",
+        "rqdata-API-convertible-get_call_info-params",
+        "rqdata-API-convertible-get_call_info-return",
+        "rqdata-API-convertible-get_call_info-example"
+      ]
+    },
+    {
+      "module": "convertible-mod",
+      "name": "convertible.get_put_info",
+      "callable": "convertible.get_put_info",
+      "package": "rqdatac",
+      "source": "services/convertible.py",
+      "symbol": "get_put_info",
+      "anchors": [
+        "rqdata-API-convertible-get_put_info",
+        "rqdata-API-convertible-get_put_info-params",
+        "rqdata-API-convertible-get_put_info-return",
+        "rqdata-API-convertible-get_put_info-example"
+      ]
+    },
+    {
+      "module": "convertible-mod",
+      "name": "convertible.get_cash_flow",
+      "callable": "convertible.get_cash_flow",
+      "package": "rqdatac",
+      "source": "services/convertible.py",
+      "symbol": "get_cash_flow",
+      "anchors": [
+        "rqdata-API-convertible-get_cash_flow",
+        "rqdata-API-convertible-get_cash_flow-params",
+        "rqdata-API-convertible-get_cash_flow-return",
+        "rqdata-API-convertible-get_cash_flow-example"
+      ]
+    },
+    {
+      "module": "convertible-mod",
+      "name": "convertible.is_suspended",
+      "callable": "convertible.is_suspended",
+      "package": "rqdatac",
+      "source": "services/convertible.py",
+      "symbol": "is_suspended",
+      "anchors": [
+        "rqdata-API-convertible-is_suspended",
+        "rqdata-API-convertible-is_suspended-params",
+        "rqdata-API-convertible-is_suspended-return",
+        "rqdata-API-convertible-is_suspended-example"
+      ]
+    },
+    {
+      "module": "convertible-mod",
+      "name": "convertible.get_instrument_industry",
+      "callable": "convertible.get_instrument_industry",
+      "package": "rqdatac",
+      "source": "services/convertible.py",
+      "symbol": "get_instrument_industry",
+      "anchors": [
+        "rqdata-API-convertible-get_instrument_industry",
+        "rqdata-API-convertible-get_instrument_industry-params",
+        "rqdata-API-convertible-get_instrument_industry-return",
+        "rqdata-API-convertible-get_instrument_industry-example"
+      ]
+    },
+    {
+      "module": "convertible-mod",
+      "name": "convertible.get_industry",
+      "callable": "convertible.get_industry",
+      "package": "rqdatac",
+      "source": "services/convertible.py",
+      "symbol": "get_industry",
+      "anchors": [
+        "rqdata-API-convertible-get_industry",
+        "rqdata-API-convertible-get_industry-params",
+        "rqdata-API-convertible-get_industry-return",
+        "rqdata-API-convertible-get_industry-example"
+      ]
+    },
+    {
+      "module": "convertible-mod",
+      "name": "convertible.get_accrued_interest_eod",
+      "callable": "convertible.get_accrued_interest_eod",
+      "package": "rqdatac",
+      "source": "services/convertible.py",
+      "symbol": "get_accrued_interest_eod",
+      "anchors": [
+        "rqdata-API-convertible-get_accrued_interest_eod",
+        "rqdata-API-convertible-get_accrued_interest_eod-params",
+        "rqdata-API-convertible-get_accrued_interest_eod-return",
+        "rqdata-API-convertible-get_accrued_interest_eod-example"
+      ]
+    },
+    {
+      "module": "convertible-mod",
+      "name": "convertible.get_call_announcement",
+      "callable": "convertible.get_call_announcement",
+      "package": "rqdatac",
+      "source": "services/convertible.py",
+      "symbol": "get_call_announcement",
+      "anchors": [
+        "rqdata-API-convertible-get_call_announcement",
+        "rqdata-API-convertible-get_call_announcement-params",
+        "rqdata-API-convertible-get_call_announcement-return",
+        "rqdata-API-convertible-get_call_announcement-example"
+      ]
+    },
+    {
+      "module": "convertible-mod",
+      "name": "convertible.get_close_price",
+      "callable": "convertible.get_close_price",
+      "package": "rqdatac",
+      "source": "services/convertible.py",
+      "symbol": "get_close_price",
+      "anchors": [
+        "rqdata-API-convertible-get_close_price",
+        "rqdata-API-convertible-get_close_price-params",
+        "rqdata-API-convertible-get_close_price-return",
+        "rqdata-API-convertible-get_close_price-example"
+      ]
+    },
+    {
+      "module": "convertible-mod",
+      "name": "convertible.get_allotment_info",
+      "callable": "convertible.get_allotment_info",
+      "package": "rqdatac",
+      "source": "services/convertible.py",
+      "symbol": "get_allotment_info",
+      "anchors": [
+        "rqdata-API-convertible-get_allotment_info",
+        "rqdata-API-convertible-get_allotment_info-params",
+        "rqdata-API-convertible-get_allotment_info-return",
+        "rqdata-API-convertible-get_allotment_info-example"
+      ]
+    },
+    {
+      "module": "convertible-mod",
+      "name": "convertible.get_indicators",
+      "callable": "convertible.get_indicators",
+      "package": "rqdatac",
+      "source": "services/convertible.py",
+      "symbol": "get_indicators",
+      "anchors": [
+        "rqdata-API-convertible-get_indicators",
+        "rqdata-API-convertible-get_indicators-params",
+        "rqdata-API-convertible-get_indicators-return",
+        "rqdata-API-convertible-get_indicators-example"
+      ]
+    },
+    {
+      "module": "convertible-mod",
+      "name": "convertible.get_credit_rating",
+      "callable": "convertible.get_credit_rating",
+      "package": "rqdatac",
+      "source": "services/convertible.py",
+      "symbol": "get_credit_rating",
+      "anchors": [
+        "rqdata-API-convertible-get_credit_rating",
+        "rqdata-API-convertible-get_credit_rating-params",
+        "rqdata-API-convertible-get_credit_rating-params-desc",
+        "rqdata-API-convertible-get_credit_rating-return",
+        "rqdata-API-convertible-get_credit_rating-example"
+      ]
+    },
+    {
+      "module": "convertible-mod",
+      "name": "convertible.get_std_discount",
+      "callable": "convertible.get_std_discount",
+      "package": "rqdatac",
+      "source": "services/convertible.py",
+      "symbol": "get_std_discount",
+      "anchors": [
+        "rqdata-API-convertible-get_std_discount",
+        "rqdata-API-convertible-get_std_discount-params",
+        "rqdata-API-convertible-get_std_discount-return",
+        "rqdata-API-convertible-get_std_discount-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.instruments",
+      "callable": "fund.instruments",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "instruments",
+      "anchors": [
+        "rqdata-API-fund-instruments",
+        "rqdata-API-fund-instruments-params",
+        "rqdata-API-fund-instruments-return",
+        "rqdata-API-fund-instruments-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.all_instruments",
+      "callable": "fund.all_instruments",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "all_instruments",
+      "anchors": [
+        "rqdata-API-fund-all_instruments",
+        "rqdata-API-fund-all_instruments-params",
+        "rqdata-API-fund-all_instruments-return",
+        "rqdata-API-fund-all_instruments-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_transition_info",
+      "callable": "fund.get_transition_info",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_transition_info",
+      "anchors": [
+        "rqdata-API-fund-get_transition_info",
+        "rqdata-API-fund-get_transition_info-params",
+        "rqdata-API-fund-get_transition_info-return",
+        "rqdata-API-fund-get_transition_info-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_nav",
+      "callable": "fund.get_nav",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_nav",
+      "anchors": [
+        "rqdata-API-fund-get_nav",
+        "rqdata-API-fund-get_nav-params",
+        "rqdata-API-fund-get_nav-return",
+        "rqdata-API-fund-get_nav-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_transaction_status",
+      "callable": "fund.get_transaction_status",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_transaction_status",
+      "anchors": [
+        "rqdata-API-fund-get_transaction_status",
+        "rqdata-API-fund-get_transaction_status-params",
+        "rqdata-API-fund-get_transaction_status-return",
+        "rqdata-API-fund-get_transaction_status-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_credit_quality",
+      "callable": "fund.get_credit_quality",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_credit_quality",
+      "anchors": [
+        "rqdata-API-fund-get_credit_quality",
+        "rqdata-API-fund-get_credit_quality-params",
+        "rqdata-API-fund-get_credit_quality-return",
+        "rqdata-API-fund-get_credit_quality-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_split",
+      "callable": "fund.get_split",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_split",
+      "anchors": [
+        "rqdata-API-fund-get_split",
+        "rqdata-API-fund-get_split-params",
+        "rqdata-API-fund-get_split-return",
+        "rqdata-API-fund-get_split-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_dividend",
+      "callable": "fund.get_dividend",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_dividend",
+      "anchors": [
+        "rqdata-API-fund-get_dividend",
+        "rqdata-API-fund-get_dividend-params",
+        "rqdata-API-fund-get_dividend-return",
+        "rqdata-API-fund-get_dividend-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_ratings",
+      "callable": "fund.get_ratings",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_ratings",
+      "anchors": [
+        "rqdata-API-fund-get_ratings",
+        "rqdata-API-fund-get_ratings-params",
+        "rqdata-API-fund-get_ratings-return",
+        "rqdata-API-fund-get_ratings-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_units_change",
+      "callable": "fund.get_units_change",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_units_change",
+      "anchors": [
+        "rqdata-API-fund-get_units_change",
+        "rqdata-API-fund-get_units_change-params",
+        "rqdata-API-fund-get_units_change-return",
+        "rqdata-API-fund-get_units_change-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_holder_structure",
+      "callable": "fund.get_holder_structure",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_holder_structure",
+      "anchors": [
+        "rqdata-API-fund-get_holder_structure",
+        "rqdata-API-fund-get_holder_structure-params",
+        "rqdata-API-fund-get_holder_structure-return",
+        "rqdata-API-fund-get_holder_structure-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_benchmark",
+      "callable": "fund.get_benchmark",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_benchmark",
+      "anchors": [
+        "rqdata-API-fund-get_benchmark",
+        "rqdata-API-fund-get_benchmark-params",
+        "rqdata-API-fund-get_benchmark-return",
+        "rqdata-API-fund-get_benchmark-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_financials",
+      "callable": "fund.get_financials",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_financials",
+      "anchors": [
+        "rqdata-API-fund-get_financials",
+        "rqdata-API-fund-get_financials-params",
+        "rqdata-API-fund-get_financials-return",
+        "rqdata-API-fund-get_financials-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_fee",
+      "callable": "fund.get_fee",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_fee",
+      "anchors": [
+        "rqdata-API-fund-get_fee",
+        "rqdata-API-fund-get_fee-params",
+        "rqdata-API-fund-get_fee-return",
+        "rqdata-API-fund-get_fee-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_benchmark_price",
+      "callable": "fund.get_benchmark_price",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_benchmark_price",
+      "anchors": [
+        "rqdata-API-fund-get_benchmark_price",
+        "rqdata-API-fund-get_benchmark_price-params",
+        "rqdata-API-fund-get_benchmark_price-return",
+        "rqdata-API-fund-get_benchmark_price-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_snapshot",
+      "callable": "fund.get_snapshot",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_snapshot",
+      "anchors": [
+        "rqdata-API-fund-get_snapshot",
+        "rqdata-API-fund-get_snapshot-params",
+        "rqdata-API-fund-get_snapshot-return",
+        "rqdata-API-fund-get_snapshot-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_indicators",
+      "callable": "fund.get_indicators",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_indicators",
+      "anchors": [
+        "rqdata-API-fund-get_indicator",
+        "rqdata-API-fund-get_indicators-params",
+        "rqdata-API-fund-get_indicators-return",
+        "rqdata-API-fund-get_indicators-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_related_code",
+      "callable": "fund.get_related_code",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_related_code",
+      "anchors": [
+        "rqdata-API-fund-get_related_code",
+        "rqdata-API-fund-get_related_code-params",
+        "rqdata-API-fund-get_related_code-return",
+        "rqdata-API-fund-get_related_code-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_daily_units",
+      "callable": "fund.get_daily_units",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_daily_units",
+      "anchors": [
+        "rqdata-API-fund-get_daily_units",
+        "rqdata-API-fund-get_daily_units-params",
+        "rqdata-API-fund-get_daily_units-return",
+        "rqdata-API-fund-get_daily_units-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_holdings",
+      "callable": "fund.get_holdings",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_holdings",
+      "anchors": [
+        "rqdata-API-fund-get_holdings",
+        "rqdata-API-fund-get_holdings-params",
+        "rqdata-API-fund-get_holdings-return",
+        "rqdata-API-fund-get_holdings-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_stock_change",
+      "callable": "fund.get_stock_change",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_stock_change",
+      "anchors": [
+        "rqdata-API-fund-get_stock_change",
+        "rqdata-API-fund-get_stock_change-params",
+        "rqdata-API-fund-get_stock_change-return",
+        "rqdata-API-fund-get_stock_change-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_term_to_maturity",
+      "callable": "fund.get_term_to_maturity",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_term_to_maturity",
+      "anchors": [
+        "rqdata-API-fund-get_term_to_maturity",
+        "rqdata-API-fund-get_term_to_maturity-params",
+        "rqdata-API-fund-get_term_to_maturity-return",
+        "rqdata-API-fund-get_term_to_maturity-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_bond_structure",
+      "callable": "fund.get_bond_structure",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_bond_stru",
+      "anchors": [
+        "rqdata-API-fund-get_bond_structure",
+        "rqdata-API-fund-get_bond_structure-params",
+        "rqdata-API-fund-get_bond_structure-return",
+        "rqdata-API-fund-get_bond_structure-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_asset_allocation",
+      "callable": "fund.get_asset_allocation",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_asset_allocation",
+      "anchors": [
+        "rqdata-API-fund-get_asset_allocation",
+        "rqdata-API-fund-get_asset_allocation-params",
+        "rqdata-API-fund-get_asset_allocation-return",
+        "rqdata-API-fund-get_asset_allocation-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_industry_allocation",
+      "callable": "fund.get_industry_allocation",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_industry_allocation",
+      "anchors": [
+        "rqdata-API-fund-get_industry_allocation",
+        "rqdata-API-fund-get_industry_allocation-params",
+        "rqdata-API-fund-get_industry_allocation-return",
+        "rqdata-API-fund-get_industry_allocation-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_qdii_scope",
+      "callable": "fund.get_qdii_scope",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_qdii_scope",
+      "anchors": [
+        "rqdata-API-fund-get_qdii_scope",
+        "rqdata-API-fund-get_qdii_scope-params",
+        "rqdata-API-fund-get_qdii_scope-return",
+        "rqdata-API-fund-get_qdii_scope-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_instrument_category",
+      "callable": "fund.get_instrument_category",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_instrument_category",
+      "anchors": [
+        "rqdata-API-fund-get_instrument_category",
+        "rqdata-API-fund-get_instrument_category-params",
+        "rqdata-API-fund-get_instrument_category-return",
+        "rqdata-API-fund-get_instrument_category-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_category",
+      "callable": "fund.get_category",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_category",
+      "anchors": [
+        "rqdata-API-fund-get_category",
+        "rqdata-API-fund-get_category-params",
+        "rqdata-API-fund-get_category-return",
+        "rqdata-API-fund-get_category-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_category_mapping",
+      "callable": "fund.get_category_mapping",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_category_mapping",
+      "anchors": [
+        "rqdata-API-fund-get_category_mapping",
+        "rqdata-API-fund-get_category_mapping-params",
+        "rqdata-API-fund-get_category_mapping-return",
+        "rqdata-API-fund-get_category_mapping-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_manager",
+      "callable": "fund.get_manager",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_manager",
+      "anchors": [
+        "rqdata-API-fund-get_manager",
+        "rqdata-API-fund-get_manager-params",
+        "rqdata-API-fund-get_manager-return",
+        "rqdata-API-fund-get_manager-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_manager_info",
+      "callable": "fund.get_manager_info",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_manager_info",
+      "anchors": [
+        "rqdata-API-fund-get_manager_info",
+        "rqdata-API-fund-get_manager_info-params",
+        "rqdata-API-fund-get_manager_info-return",
+        "rqdata-API-fund-get_manager_info-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_manager_indicators",
+      "callable": "fund.get_manager_indicators",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_manager_indicators",
+      "anchors": [
+        "rqdata-API-fund-get_manager_indicators",
+        "rqdata-API-fund-get_manager_indicators-params",
+        "rqdata-API-fund-get_manager_indicators-return",
+        "rqdata-API-fund-get_manager_indicators-example"
+      ]
+    },
+    {
+      "module": "fund-mod",
+      "name": "fund.get_manager_weight_info",
+      "callable": "fund.get_manager_weight_info",
+      "package": "rqdatac_fund",
+      "source": "api.py",
+      "symbol": "get_manager_weight_info",
+      "anchors": [
+        "rqdata-API-fund-get_manager_weight_info",
+        "rqdata-API-fund-get_manager_weight_info-params",
+        "rqdata-API-fund-get_manager_weight_info-return",
+        "rqdata-API-fund-get_manager_weight_info-example"
+      ]
+    },
+    {
+      "module": "futures-mod",
+      "name": "futures.get_dominant",
+      "callable": "futures.get_dominant",
+      "package": "rqdatac",
+      "source": "services/future.py",
+      "symbol": "get_dominant",
+      "anchors": [
+        "rqdata-API-futures-get_dominant",
+        "rqdata-API-futures-get_dominant-params",
+        "rqdata-API-futures-get_dominant-return",
+        "rqdata-API-futures-get_dominant-example"
+      ]
+    },
+    {
+      "module": "futures-mod",
+      "name": "futures.get_contracts",
+      "callable": "futures.get_contracts",
+      "package": "rqdatac",
+      "source": "services/basic.py",
+      "symbol": "get_contracts",
+      "anchors": [
+        "rqdata-API-futures-get_contracts",
+        "rqdata-API-futures-get_contracts-params",
+        "rqdata-API-futures-get_contracts-return",
+        "rqdata-API-futures-get_contracts-example"
+      ]
+    },
+    {
+      "module": "futures-mod",
+      "name": "futures.get_dominant_price",
+      "callable": "futures.get_dominant_price",
+      "package": "rqdatac",
+      "source": "services/future.py",
+      "symbol": "get_dominant_price",
+      "anchors": [
+        "rqdata-API-futures-get_dominant_price",
+        "rqdata-API-futures-get_dominant_price-params",
+        "rqdata-API-futures-get_dominant_price-return",
+        "rqdata-API-futures-get_dominant_price-example"
+      ]
+    },
+    {
+      "module": "futures-mod",
+      "name": "futures.get_ex_factor",
+      "callable": "futures.get_ex_factor",
+      "package": "rqdatac",
+      "source": "services/future.py",
+      "symbol": "get_ex_factor",
+      "anchors": [
+        "rqdata-API-futures-get_ex_factor",
+        "rqdata-API-futures-get_ex_factor-params",
+        "rqdata-API-futures-get_ex_factor-return",
+        "rqdata-API-futures-get_ex_factor-example"
+      ]
+    },
+    {
+      "module": "futures-mod",
+      "name": "futures.get_contract_multiplier",
+      "callable": "futures.get_contract_multiplier",
+      "package": "rqdatac",
+      "source": "services/future.py",
+      "symbol": "get_contract_multiplier",
+      "anchors": [
+        "rqdata-API-futures-get_contract_multiplier",
+        "rqdata-API-futures-get_contract_multiplier-params",
+        "rqdata-API-futures-get_contract_multiplier-return",
+        "rqdata-API-futures-get_contract_multiplier-example"
+      ]
+    },
+    {
+      "module": "futures-mod",
+      "name": "futures.get_exchange_daily",
+      "callable": "futures.get_exchange_daily",
+      "package": "rqdatac",
+      "source": "services/future.py",
+      "symbol": "get_exchange_daily",
+      "anchors": [
+        "rqdata-API-futures-get_exchange_daily",
+        "rqdata-API-futures-get_exchange_daily-params",
+        "rqdata-API-futures-get_exchange_daily-return",
+        "rqdata-API-futures-get_exchange_daily-example"
+      ]
+    },
+    {
+      "module": "futures-mod",
+      "name": "futures.get_continuous_contracts",
+      "callable": "futures.get_continuous_contracts",
+      "package": "rqdatac",
+      "source": "services/future.py",
+      "symbol": "get_continuous_contracts",
+      "anchors": [
+        "rqdata-API-futures.get_continuous_contracts",
+        "rqdata-API-futures-get_continuous_contracts-params",
+        "rqdata-API-futures-get_continuous_contracts-return",
+        "rqdata-API-futures-get_continuous_contracts-example"
+      ]
+    },
+    {
+      "module": "futures-mod",
+      "name": "futures.get_member_rank",
+      "callable": "futures.get_member_rank",
+      "package": "rqdatac",
+      "source": "services/future.py",
+      "symbol": "get_member_rank",
+      "anchors": [
+        "rqdata-API-futures-get_member_rank",
+        "rqdata-API-futures-get_member_rank-params",
+        "rqdata-API-futures-get_member_rank-return",
+        "rqdata-API-futures-get_member_rank-example"
+      ]
+    },
+    {
+      "module": "futures-mod",
+      "name": "futures.get_warehouse_stocks",
+      "callable": "futures.get_warehouse_stocks",
+      "package": "rqdatac",
+      "source": "services/future.py",
+      "symbol": "get_warehouse_stocks",
+      "anchors": [
+        "rqdata-API-futures-get_warehouse_stocks",
+        "rqdata-API-futures-get_warehouse_stocks-params",
+        "rqdata-API-futures-get_warehouse_stocks-return",
+        "rqdata-API-futures-get_warehouse_stocks-example"
+      ]
+    },
+    {
+      "module": "futures-mod",
+      "name": "futures.get_basis",
+      "callable": "futures.get_basis",
+      "package": "rqdatac",
+      "source": "services/future.py",
+      "symbol": "get_basis",
+      "anchors": [
+        "rqdata-API-futures-get_basis",
+        "rqdata-API-futures-get_basis-params",
+        "rqdata-API-futures-get_basis-return",
+        "rqdata-API-futures-get_basis-example"
+      ]
+    },
+    {
+      "module": "futures-mod",
+      "name": "futures.get_current_basis",
+      "callable": "futures.get_current_basis",
+      "package": "rqdatac",
+      "source": "services/future.py",
+      "symbol": "get_current_basis",
+      "anchors": [
+        "rqdata-API-futures-get_current_basis",
+        "rqdata-API-futures-get_current_basis-params",
+        "rqdata-API-futures-get_current_basis-return",
+        "rqdata-API-futures-get_current_basis-example"
+      ]
+    },
+    {
+      "module": "futures-mod",
+      "name": "futures.get_trading_parameters",
+      "callable": "futures.get_trading_parameters",
+      "package": "rqdatac",
+      "source": "services/future.py",
+      "symbol": "get_trading_parameters",
+      "anchors": [
+        "rqdata-API-futures-get_trading_parameters",
+        "rqdata-API-futures-get_trading_parameters-params",
+        "rqdata-API-futures-get_trading_parameters-return",
+        "rqdata-API-futures-get_trading_parameters-example"
+      ]
+    },
+    {
+      "module": "futures-mod",
+      "name": "futures.get_roll_yield",
+      "callable": "futures.get_roll_yield",
+      "package": "rqdatac",
+      "source": "services/future.py",
+      "symbol": "get_roll_yield",
+      "anchors": [
+        "rqdata-API-futures-get_roll_yield",
+        "rqdata-API-futures-get_roll_yield-params",
+        "rqdata-API-futures-get_roll_yield-return",
+        "rqdata-API-futures-get_roll_yield-example"
+      ]
+    },
+    {
+      "module": "futures-mod",
+      "name": "futures.get_predicted_dividend_point",
+      "callable": "futures.get_predicted_dividend_point",
+      "package": "rqdatac",
+      "source": "services/future.py",
+      "symbol": "get_predicted_dividend_point",
+      "anchors": [
+        "rqdata-API-futures-get_predicted_dividend_point",
+        "rqdata-API-futures-get_predicted_dividend_point-params",
+        "rqdata-API-futures-get_predicted_dividend_point-return",
+        "rqdata-API-futures-get_predicted_dividend_point-example"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "all_instruments",
+      "callable": "all_instruments",
+      "package": "rqdatac",
+      "source": "services/basic.py",
+      "symbol": "all_instruments",
+      "anchors": [
+        "rqdata-API-all_instruments",
+        "rqdata-API-all_instruments-params",
+        "rqdata-API-all_instruments-return",
+        "rqdata-API-all_instruments-example"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "instruments",
+      "callable": "instruments",
+      "package": "rqdatac",
+      "source": "services/basic.py",
+      "symbol": "instruments",
+      "anchors": [
+        "rqdata-API-instruments",
+        "rqdata-API-instruments-params-genericapi",
+        "rqdata-API-instruments-return-genericapi",
+        "rqdata-API-instruments-example"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "id_convert",
+      "callable": "id_convert",
+      "package": "rqdatac",
+      "source": "services/basic.py",
+      "symbol": "id_convert",
+      "anchors": [
+        "rqdata-API-id_convert",
+        "rqdata-API-id_convert-params",
+        "rqdata-API-id_convert-return",
+        "rqdata-API-id_convert-example"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "get_price",
+      "callable": "get_price",
+      "package": "rqdatac",
+      "source": "services/get_price.py",
+      "symbol": "get_price",
+      "anchors": [
+        "rqdata-API-get_price-genericapi",
+        "rqdata-API-get_price-params",
+        "rqdata-API-get_price-return",
+        "rqdata-API-get_price-example-genericapi"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "get_auction_info",
+      "callable": "get_auction_info",
+      "package": "rqdatac",
+      "source": "services/ksh_auction_info.py",
+      "symbol": "get_auction_info",
+      "anchors": [
+        "rqdata-API-get_auction_info",
+        "rqdata-API-get_auction_info-params",
+        "rqdata-API-get_auction_info-return",
+        "rqdata-API-get_auction_info-example"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "get_ticks",
+      "callable": "get_ticks",
+      "package": "rqdatac",
+      "source": "services/live.py",
+      "symbol": "get_ticks",
+      "anchors": [
+        "rqdata-API-get_ticks",
+        "rqdata-API-get_ticks-params",
+        "rqdata-API-get-ticks-return",
+        "rqdata-API-get_ticks-example"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "get_live_ticks",
+      "callable": "get_live_ticks",
+      "package": "rqdatac",
+      "source": "services/live.py",
+      "symbol": "get_live_ticks",
+      "anchors": [
+        "rqdata-API-get_live_ticks",
+        "rqdata-API-get_live_ticks-params",
+        "rqdata-API-get_live_ticks-return",
+        "rqdata-API-get_live_ticks-example"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "get_open_auction_info",
+      "callable": "get_open_auction_info",
+      "package": "rqdatac",
+      "source": "services/get_capital_flow.py",
+      "symbol": "get_open_auction_info",
+      "anchors": [
+        "rqdata-API-get_open_auction_info",
+        "rqdata-API-get_open_auction_info-params",
+        "rqdata-API-get_open_auction_info-return",
+        "rqdata-API-get_open_auction_info-example"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "current_minute",
+      "callable": "current_minute",
+      "package": "rqdatac",
+      "source": "services/live.py",
+      "symbol": "current_minute",
+      "anchors": [
+        "rqdata-API-current_minute",
+        "rqdata-API-current_minute-params",
+        "rqdata-API-current_minute-return",
+        "rqdata-API-current_minute-example"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "get_price_change_rate",
+      "callable": "get_price_change_rate",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_price_change_rate",
+      "anchors": [
+        "rqdata-API-get_price_change_rate",
+        "rqdata-API-get_price_change_rate-params",
+        "rqdata-API-get_price_change_rate-return",
+        "rqdata-API-get_price_change_rate-example"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "current_snapshot",
+      "callable": "current_snapshot",
+      "package": "rqdatac",
+      "source": "services/live.py",
+      "symbol": "current_snapshot",
+      "anchors": [
+        "rqdata-API-current_snapshot",
+        "rqdata-API-current_snapshot-params",
+        "rqdata-API-current_snapshot-return",
+        "rqdata-API-current_snapshot-example"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "get_trading_dates",
+      "callable": "get_trading_dates",
+      "package": "rqdatac",
+      "source": "services/calendar.py",
+      "symbol": "get_trading_dates",
+      "anchors": [
+        "rqdata-API-get_trading_dates",
+        "rqdata-API-get_trading_dates-params",
+        "rqdata-API-get_trading_dates-return",
+        "rqdata-API-get_trading_dates-example"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "get_previous_trading_date",
+      "callable": "get_previous_trading_date",
+      "package": "rqdatac",
+      "source": "services/calendar.py",
+      "symbol": "get_previous_trading_date",
+      "anchors": [
+        "rqdata-API-get_previous_trading_date",
+        "rqdata-API-get_previous_trading_date-params",
+        "rqdata-API-get_previous_trading_date-return",
+        "rqdata-API-get_previous_trading_date-example"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "get_next_trading_date",
+      "callable": "get_next_trading_date",
+      "package": "rqdatac",
+      "source": "services/calendar.py",
+      "symbol": "get_next_trading_date",
+      "anchors": [
+        "rqdata-API-get_next_trading_date",
+        "rqdata-API-get_next_trading_date-params",
+        "rqdata-API-get_next_trading_date-return",
+        "rqdata-API-get_next_trading_date-example"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "get_latest_trading_date",
+      "callable": "get_latest_trading_date",
+      "package": "rqdatac",
+      "source": "services/calendar.py",
+      "symbol": "get_latest_trading_date",
+      "anchors": [
+        "rqdata-API-get_latest_trading_date",
+        "rqdata-API-get_latest_trading_date-params",
+        "qqdata-API-get_latest_trading_date-return",
+        "rqdata-API-get_latest_trading_date-example"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "get_trading_hours",
+      "callable": "get_trading_hours",
+      "package": "rqdatac",
+      "source": "services/basic.py",
+      "symbol": "get_trading_hours",
+      "anchors": [
+        "rqdata-API-get_trading_hours",
+        "rqdata-API-get_trading_hours-params",
+        "rqdata-API-get_trading_hours-return",
+        "rqdata-API-get_trading_hours-example"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "get_trading_periods",
+      "callable": "get_trading_periods",
+      "package": "rqdatac",
+      "source": "services/basic.py",
+      "symbol": "get_trading_periods",
+      "anchors": [
+        "rqdata-API-get_trading_periods",
+        "rqdata-API-get_trading_periods-params",
+        "rqdata-API-get_trading_periods-return",
+        "rqdata-API-get_trading_periods-example"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "get_yield_curve",
+      "callable": "get_yield_curve",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_yield_curve",
+      "anchors": [
+        "rqdata-API-get_yield_curve",
+        "rqdata-API-get_yield_curve-params",
+        "rqdat-API-get_yield_curve-return",
+        "rqdata-API-get_yield_curve-example"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "get_future_latest_trading_date",
+      "callable": "get_future_latest_trading_date",
+      "package": "rqdatac",
+      "source": "services/calendar.py",
+      "symbol": "get_future_latest_trading_date",
+      "anchors": [
+        "rqdata-API-get_future_latest_trading_date",
+        "rqdata-API-get_future_latest_trading_date-params",
+        "rqdata-API-get_future_latest_trading_date-return",
+        "rqdata-API-get_future_latest_trading_date-example"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "get_vwap",
+      "callable": "get_vwap",
+      "package": "rqdatac",
+      "source": "services/get_price.py",
+      "symbol": "get_vwap",
+      "anchors": [
+        "rqdata-API-get_vwap",
+        "rqdata-API-get_vwap-params",
+        "rqdata-API-get_vwap-return",
+        "rqdata-API-get_vwap-example"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "is_data_ready",
+      "callable": "is_data_ready",
+      "package": "rqdatac",
+      "source": "services/basic.py",
+      "symbol": "is_data_ready",
+      "anchors": [
+        "rqdata-API-is_data_ready",
+        "rqdata-API-is_data_ready-params",
+        "rqdata-API-is_data_ready-type",
+        "rqdata-API-is_data_ready-return",
+        "rqdata-API-is_data_ready-example"
+      ]
+    },
+    {
+      "module": "generic-api",
+      "name": "get_symbol_change_info",
+      "callable": "get_symbol_change_info",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_symbol_change_info",
+      "anchors": [
+        "rqdata-API-get-symbol-change-info",
+        "rqdata-API-get-symbol-change-info-params",
+        "rqdata-API-get-symbol-change-info-return",
+        "rqdata-API-get-symbol-change-info-example"
+      ]
+    },
+    {
+      "module": "indices-mod",
+      "name": "index_indicator",
+      "callable": "index_indicator",
+      "package": "rqdatac",
+      "source": "services/index.py",
+      "symbol": "index_indicator",
+      "anchors": [
+        "rqdata-API-index_indicator",
+        "rqdata-API-index_indicator-params",
+        "rqdata-API-index_indicator-return",
+        "rqdata-API-index_indicator-example"
+      ]
+    },
+    {
+      "module": "indices-mod",
+      "name": "index_components",
+      "callable": "index_components",
+      "package": "rqdatac",
+      "source": "services/index.py",
+      "symbol": "index_components",
+      "anchors": [
+        "rqdata-API-index-components",
+        "rqdata-API-index-components-params",
+        "rqdata-API-index-components-return",
+        "rqdata-API-index-components-example"
+      ]
+    },
+    {
+      "module": "indices-mod",
+      "name": "index_weights",
+      "callable": "index_weights",
+      "package": "rqdatac",
+      "source": "services/index.py",
+      "symbol": "index_weights",
+      "anchors": [
+        "rqdata-API-index-weights",
+        "rqdata-API-index_weights-params",
+        "rqdata-API-index_weights-return",
+        "rqdata-API-index_weights-example"
+      ]
+    },
+    {
+      "module": "indices-mod",
+      "name": "index_weights_ex",
+      "callable": "index_weights_ex",
+      "package": "rqdatac",
+      "source": "services/index.py",
+      "symbol": "index_weights_ex",
+      "anchors": [
+        "rqdata-API-index_weights_ex",
+        "rqdata-API-index_weights_ex-list",
+        "rqdata-API-index_weights_ex-params",
+        "rqdata-API-index_weights_ex-return",
+        "rqdata-API-index_weights_ex-example"
+      ]
+    },
+    {
+      "module": "indices-mod",
+      "name": "etf.get_components",
+      "callable": "etf.get_components",
+      "package": "rqdatac",
+      "source": "services/etf.py",
+      "symbol": "get_components",
+      "anchors": [
+        "rqdata-API-etf-get_components",
+        "rqdata-API-etf-get_components-params",
+        "rqdata-API-etf-get_components-return",
+        "rqdata-API-etf-get_etf_components-example"
+      ]
+    },
+    {
+      "module": "indices-mod",
+      "name": "etf.get_cash_components",
+      "callable": "etf.get_cash_components",
+      "package": "rqdatac",
+      "source": "services/etf.py",
+      "symbol": "get_cash_components",
+      "anchors": [
+        "rqdata-API-etf-get_cash_components",
+        "rqdata-API-etf-get_cash_components-params",
+        "rqdata-API-etf-get_cash_components-return",
+        "rqdata-API-etf-get_cash_components-example"
+      ]
+    },
+    {
+      "module": "indices-mod",
+      "name": "etf.get_turnover_rate",
+      "callable": "etf.get_turnover_rate",
+      "package": "rqdatac",
+      "source": "services/etf.py",
+      "symbol": "get_turnover_rate",
+      "anchors": [
+        "rqdata-API-etf_get_turnover_rate",
+        "rqdata-API-etf_get_turnover_rate-params",
+        "rqdata-API-etf_get_turnover_rate-return",
+        "rqdata-API-etf_get_turnover_rate-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.get_reserve_ratio",
+      "callable": "econ.get_reserve_ratio",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "get_reserve_ratio",
+      "anchors": [
+        "rqdata-API-econ-get_reserve_ratio",
+        "rqdata-API-econ-get_reserve_ratio-param",
+        "rqdata-API-econ-get_reserve_ratio-return",
+        "rqdata-API-econ-get_reserve_ratio-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.get_money_supply",
+      "callable": "econ.get_money_supply",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "get_money_supply",
+      "anchors": [
+        "rqdata-API-econ-get_money_supply",
+        "rqdata-API-econ-get_money_supply-param",
+        "rqdata-API-econ-get_money_supply-return",
+        "rqdata-API-econ-get_money_supply-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.fiscal_indicators",
+      "callable": "econ.fiscal_indicators",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "fiscal_indicators",
+      "anchors": [
+        "rqdata-API-econ-fiscal_indicators",
+        "rqdata-API-econ-fiscal_indicators-param",
+        "rqdata-API-econ-fiscal_indicators-return",
+        "rqdata-API-econ-fiscal_indicators-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.trade_fx",
+      "callable": "econ.trade_fx",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "trade_fx",
+      "anchors": [
+        "rqdata-API-econ-trade_fx",
+        "rqdata-API-econ-trade_fx-param",
+        "rqdata-API-econ-trade_fx-return",
+        "rqdata-API-econ-trade_fx-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.money_market_fixed_income",
+      "callable": "econ.money_market_fixed_income",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "money_market_fixed_income",
+      "anchors": [
+        "rqdata-API-econ-money_market_fixed_income",
+        "rqdata-API-econ-money_market_fixed_income-param",
+        "rqdata-API-econ-money_market_fixed_income-return",
+        "rqdata-API-econ-money_market_fixed_income-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.invest_fixed_realestate",
+      "callable": "econ.invest_fixed_realestate",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "invest_fixed_realestate",
+      "anchors": [
+        "rqdata-API-econ-invest_fixed_realestate",
+        "rqdata-API-econ-invest_fixed_realestate-param",
+        "rqdata-API-econ-invest_fixed_realestate-return",
+        "rqdata-API-econ-invest_fixed_realestate-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.production_indicators",
+      "callable": "econ.production_indicators",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "production_indicators",
+      "anchors": [
+        "rqdata-API-econ-production_indicators",
+        "rqdata-API-econ-production_indicators-param",
+        "rqdata-API-econ-production_indicators-return",
+        "rqdata-API-econ-production_indicators-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.credit_financing",
+      "callable": "econ.credit_financing",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "credit_financing",
+      "anchors": [
+        "rqdata-API-econ-credit_financing",
+        "rqdata-API-econ-credit_financing-param",
+        "rqdata-API-econ-credit_financing-return",
+        "rqdata-API-econ-credit_financing-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.retail_indicators",
+      "callable": "econ.retail_indicators",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "retail_indicators",
+      "anchors": [
+        "rqdata-API-econ-retail_indicators",
+        "rqdata-API-econ-retail_indicators-param",
+        "rqdata-API-econ-retail_indicators-return",
+        "rqdata-API-econ-retail_indicators-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.insurance_indicators",
+      "callable": "econ.insurance_indicators",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "insurance_indicators",
+      "anchors": [
+        "rqdata-API-econ-insurance_indicators",
+        "rqdata-API-econ-insurance_indicators-param",
+        "rqdata-API-econ-insurance_indicators-return",
+        "rqdata-API-econ-insurance_indicators-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.price_indicators",
+      "callable": "econ.price_indicators",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "price_indicators",
+      "anchors": [
+        "rqdata-API-econ-price_indicators",
+        "rqdata-API-econ-price_indicators-param",
+        "rqdata-API-econ-price_indicators-return",
+        "rqdata-API-econ-price_indicators-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.pmi_sentiment_targets",
+      "callable": "econ.pmi_sentiment_targets",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "pmi_sentiment_targets",
+      "anchors": [
+        "rqdata-API-econ-pmi_sentiment_targets",
+        "rqdata-API-econ-pmi_sentiment_targets-param",
+        "rqdata-API-econ-pmi_sentiment_targets-return",
+        "rqdata-API-econ-pmi_sentiment_targets-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.get_fixing_repo_rate",
+      "callable": "econ.get_fixing_repo_rate",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "get_fixing_repo_rate",
+      "anchors": [
+        "rqdata-API-econ-get_fixing_repo_rate",
+        "rqdata-API-econ-get_fixing_repo_rate-param",
+        "rqdata-API-econ-get_fixing_repo_rate-return",
+        "rqdata-API-econ-get_fixing_repo_rate-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.get_us_treasury_yield",
+      "callable": "econ.get_us_treasury_yield",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "get_us_treasury_yield",
+      "anchors": [
+        "rqdata-API-econ-get_us_treasury_yield",
+        "rqdata-API-econ-get_us_treasury_yield-param",
+        "rqdata-API-econ-get_us_treasury_yield-return",
+        "rqdata-API-econ-get_us_treasury_yield-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.get_index",
+      "callable": "econ.get_index",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "get_index",
+      "anchors": [
+        "rqdata-API-econ-get_index",
+        "rqdata-API-econ-get_index-param",
+        "rqdata-API-econ-get_index-return",
+        "rqdata-API-econ-get_index-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.get_oil_price",
+      "callable": "econ.get_oil_price",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "get_oil_price",
+      "anchors": [
+        "rqdata-API-econ-get_oil_price",
+        "rqdata-API-econ-get_oil_price-param",
+        "rqdata-API-econ-get_oil_price-return",
+        "rqdata-API-econ-get_oil_price-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.get_gold_reserves",
+      "callable": "econ.get_gold_reserves",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "get_gold_reserves",
+      "anchors": [
+        "rqdata-API-econ-get_gold_reserves",
+        "rqdata-API-econ-get_gold_reserves-param",
+        "rqdata-API-econ-get_gold_reserves-return",
+        "rqdata-API-econ-get_gold_reserves-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.get_interbank_pledged_repo_rate",
+      "callable": "econ.get_interbank_pledged_repo_rate",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "get_interbank_pledged_repo_rate",
+      "anchors": [
+        "rqdata-API-econ-get_interbank_pledged_repo_rate",
+        "rqdata-API-econ-get_interbank_pledged_repo_rate-param",
+        "rqdata-API-econ-get_interbank_pledged_repo_rate-return",
+        "rqdata-API-econ-get_interbank_pledged_repo_rate-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.get_cny_reference_rate",
+      "callable": "econ.get_cny_reference_rate",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "get_cny_reference_rate",
+      "anchors": [
+        "rqdata-API-econ-get_cny_reference_rate",
+        "rqdata-API-econ-get_cny_reference_rate-parameters",
+        "rqdata-API-econ-get_cny_reference_rate-return",
+        "rqdata-API-econ-get_cny_reference_rate-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.get_metal_etf_holding",
+      "callable": "econ.get_metal_etf_holding",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "get_metal_etf_holding",
+      "anchors": [
+        "rqdata-API-econ-get_metal_etf_holding",
+        "rqdata-API-econ-get_metal_etf_holding-parameters",
+        "rqdata-API-econ-get_metal_etf_holding-return",
+        "rqdata-API-econ-get_metal_etf_holding-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.get_cftc_position",
+      "callable": "econ.get_cftc_position",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "get_cftc_position",
+      "anchors": [
+        "rqdata-API-econ-get_cftc_position",
+        "rqdata-API-econ-get_cftc_position-parameters",
+        "rqdata-API-econ-get_cftc_position-return",
+        "rqdata-API-econ-get_cftc_position-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.get_cme_report",
+      "callable": "econ.get_cme_report",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "get_cme_report",
+      "anchors": [
+        "rqdata-API-econ-get_cme_report",
+        "rqdata-API-econ-get_cme_report-parameters",
+        "rqdata-API-econ-get_cme_report-return",
+        "rqdata-API-econ-get_cme_report-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.get_lme_inventory",
+      "callable": "econ.get_lme_inventory",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "get_lme_inventory",
+      "anchors": [
+        "rqdata-API-econ-get_lme_inventory",
+        "rqdata-API-econ-get_lme_inventory-parameters",
+        "rqdata-API-econ-get_lme_inventory-return",
+        "rqdata-API-econ-get_lme_inventory-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.get_house_price_index",
+      "callable": "econ.get_house_price_index",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "get_house_price_index",
+      "anchors": [
+        "rqdata-API-econ-get_house_price_index",
+        "rqdata-API-econ-get_house_price_index-param",
+        "rqdata-API-econ-get_house_price_index-return",
+        "rqdata-API-econ-get_house_price_index-example"
+      ]
+    },
+    {
+      "module": "macro-economy",
+      "name": "econ.get_hk_interbank_offered_rate",
+      "callable": "econ.get_hk_interbank_offered_rate",
+      "package": "rqdatac",
+      "source": "services/econ.py",
+      "symbol": "get_hk_interbank_offered_rate",
+      "anchors": [
+        "rqdata-API-econ-get_hk_interbank_offered_rate",
+        "rqdata-API-econ-get_hk_interbank_offered_rate-param",
+        "rqdata-API-econ-get_hk_interbank_offered_rate-return",
+        "rqdata-API-econ-get_hk_interbank_offered_rate-example"
+      ]
+    },
+    {
+      "module": "manual",
+      "name": "rqdatac.info",
+      "callable": "info",
+      "package": "rqdatac",
+      "source": "services/basic.py",
+      "symbol": "info",
+      "anchors": [
+        "rqdata-API-info"
+      ]
+    },
+    {
+      "module": "manual",
+      "name": "rqdatac.user.get_quota",
+      "callable": "user.get_quota",
+      "package": "rqdatac",
+      "source": "services/basic.py",
+      "symbol": "get_quota",
+      "anchors": [
+        "rqdata-API-user-get_quota"
+      ]
+    },
+    {
+      "module": "options-mod",
+      "name": "options.get_contracts",
+      "callable": "options.get_contracts",
+      "package": "rqdatac",
+      "source": "services/options.py",
+      "symbol": "get_contracts",
+      "anchors": [
+        "rqdata-API-options-get-contract-property",
+        "rqdata-API-options-get-contract-property-params",
+        "rqdata-API-options-get-contract-property-return",
+        "rqdata-API-options-get-contract-property-example"
+      ]
+    },
+    {
+      "module": "options-mod",
+      "name": "options.get_greeks",
+      "callable": "options.get_greeks",
+      "package": "rqdatac",
+      "source": "services/options.py",
+      "symbol": "get_greeks",
+      "anchors": [
+        "rqdata-API-options-get_greeks",
+        "rqdata-API-options-get_greeks-params",
+        "rqdata-API-options-get_greeks-return",
+        "rqdata-API-options-get_greeks-example"
+      ]
+    },
+    {
+      "module": "options-mod",
+      "name": "options.get_contract_property",
+      "callable": "options.get_contract_property",
+      "package": "rqdatac",
+      "source": "services/options.py",
+      "symbol": "get_contract_property",
+      "anchors": [
+        "rqdata-API-options-get-contract_property",
+        "rqdata-API-options-get-contract_property-params",
+        "rqdata-API-options-get-contract_property-return",
+        "rqdata-API-options-get-contract_property-example"
+      ]
+    },
+    {
+      "module": "options-mod",
+      "name": "options.get_dominant_month",
+      "callable": "options.get_dominant_month",
+      "package": "rqdatac",
+      "source": "services/options.py",
+      "symbol": "get_dominant_month",
+      "anchors": [
+        "rqdata-API-options-get_dominant_month",
+        "rqdata-API-options-get_dominant_month-params",
+        "rqdata-API-options-get_dominant_month-return",
+        "rqdata-API-options-get_dominant_month-example"
+      ]
+    },
+    {
+      "module": "options-mod",
+      "name": "options.get_indicators",
+      "callable": "options.get_indicators",
+      "package": "rqdatac",
+      "source": "services/options.py",
+      "symbol": "get_indicators",
+      "anchors": [
+        "rqdata-API-options-get_indicators",
+        "rqdata-API-options-get_indicators-params",
+        "rqdata-API-options-get_indicators-return",
+        "test-tip",
+        "rqdata-API-options-get_indicators-example"
+      ]
+    },
+    {
+      "module": "options-mod",
+      "name": "options.get_member_rank",
+      "callable": "options.get_member_rank",
+      "package": "rqdatac",
+      "source": "services/options.py",
+      "symbol": "get_member_rank",
+      "anchors": [
+        "rqdata-API-options-get_member_rank",
+        "rqdata-API-options-get_member_rank-params",
+        "rqdata-API-options-get_member_rank-return",
+        "test-tip",
+        "rqdata-API-options-get_member_rank-example"
+      ]
+    },
+    {
+      "module": "options-mod",
+      "name": "options.get_atm_iv",
+      "callable": "options.get_atm_iv",
+      "package": "rqdatac",
+      "source": "services/options.py",
+      "symbol": "get_atm_iv",
+      "anchors": [
+        "rqdata-API-options-get_atm_iv",
+        "rqdata-API-options-get_atm_iv-params",
+        "rqdata-API-options-get_atm_iv-return",
+        "test-tip",
+        "rqdata-API-options-get_atm_iv-example"
+      ]
+    },
+    {
+      "module": "repo",
+      "name": "get_interbank_offered_rate",
+      "callable": "get_interbank_offered_rate",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_interbank_offered_rate",
+      "anchors": [
+        "rqdata-API-get_interbank_offered_rate",
+        "rqdata-API-get_interbank_offered_rate-params",
+        "rqdata-API-get_interbank_offered_rate-return",
+        "rqdata-API-get_interbank_offered_rate-example"
+      ]
+    },
+    {
+      "module": "ricequant-index",
+      "name": "get_price",
+      "callable": "get_price",
+      "package": "rqdatac",
+      "source": "services/get_price.py",
+      "symbol": "get_price",
+      "anchors": [
+        "rqdata-API-get_price",
+        "rqdata-API-get_price-params",
+        "rqdata-API-get_price-return",
+        "rqdata-API-get_price-example"
+      ]
+    },
+    {
+      "module": "ricequant-index",
+      "name": "index_components",
+      "callable": "index_components",
+      "package": "rqdatac",
+      "source": "services/index.py",
+      "symbol": "index_components",
+      "anchors": [
+        "rqdata-API-index-components",
+        "rqdata-API-index-components-params",
+        "rqdata-API-index-components-return",
+        "rqdata-API-index-components-example"
+      ]
+    },
+    {
+      "module": "ricequant-index",
+      "name": "index_weights",
+      "callable": "index_weights",
+      "package": "rqdatac",
+      "source": "services/index.py",
+      "symbol": "index_weights",
+      "anchors": [
+        "rqdata-API-index-weights",
+        "rqdata-API-index_weights-params",
+        "rqdata-API-index_weights-return",
+        "rqdata-API-index_weights-example"
+      ]
+    },
+    {
+      "module": "risk-factors-mod",
+      "name": "get_factor_exposure",
+      "callable": "get_factor_exposure",
+      "package": "rqdatac",
+      "source": "services/factor.py",
+      "symbol": "get_factor_exposure",
+      "anchors": [
+        "rqdata-API-get_factor_exposure",
+        "rqdata-API-get_factor_exposure-params",
+        "rqdata-API-get_factor_exposure-return",
+        "rqdata-API-get_factor_exposure-example"
+      ]
+    },
+    {
+      "module": "risk-factors-mod",
+      "name": "get_descriptor_exposure",
+      "callable": "get_descriptor_exposure",
+      "package": "rqdatac",
+      "source": "services/factor.py",
+      "symbol": "get_descriptor_exposure",
+      "anchors": [
+        "rqdata-API-get_descriptor_exposure",
+        "rqdata-API-get_descriptor_exposure-params",
+        "rqdata-API-get_descriptor_exposure-return",
+        "rqdata-API-get_descriptor_exposure-example"
+      ]
+    },
+    {
+      "module": "risk-factors-mod",
+      "name": "get_stock_beta",
+      "callable": "get_stock_beta",
+      "package": "rqdatac",
+      "source": "services/factor.py",
+      "symbol": "get_stock_beta",
+      "anchors": [
+        "rqdata-API-get_stock_beta",
+        "rqdata-API-get_stock_beta-params",
+        "rqdata-API-get_stock_beta-return",
+        "rqdata-API-get_stock_beta-example"
+      ]
+    },
+    {
+      "module": "risk-factors-mod",
+      "name": "get_factor_return",
+      "callable": "get_factor_return",
+      "package": "rqdatac",
+      "source": "services/factor.py",
+      "symbol": "get_factor_return",
+      "anchors": [
+        "rqdata-API-get_factor_return",
+        "rqdata-API-get_factor_return-params",
+        "rqdata-API-get_factor_return-return",
+        "rqdata-API-get_factor_return-example"
+      ]
+    },
+    {
+      "module": "risk-factors-mod",
+      "name": "get_specific_return",
+      "callable": "get_specific_return",
+      "package": "rqdatac",
+      "source": "services/factor.py",
+      "symbol": "get_specific_return",
+      "anchors": [
+        "rqdata-API-get_specific_return",
+        "rqdata-API-get_specific_return-params",
+        "rqdata-API-get_specific_return-return",
+        "rqdata-API-get_specific_return-example"
+      ]
+    },
+    {
+      "module": "risk-factors-mod",
+      "name": "get_factor_covariance",
+      "callable": "get_factor_covariance",
+      "package": "rqdatac",
+      "source": "services/factor.py",
+      "symbol": "get_factor_covariance",
+      "anchors": [
+        "rqdata-API-get_factor_covariance",
+        "rqdata-API-get_factor_covariance-params",
+        "rqdata-API-get_factor_covariance-return",
+        "rqdata-API-get_factor_covariance-example"
+      ]
+    },
+    {
+      "module": "risk-factors-mod",
+      "name": "get_specific_risk",
+      "callable": "get_specific_risk",
+      "package": "rqdatac",
+      "source": "services/factor.py",
+      "symbol": "get_specific_risk",
+      "anchors": [
+        "rqdata-API-get_specific_risk",
+        "rqdata-API-get_specific_risk-params",
+        "rqdata-API-get_specific_risk-return",
+        "rqdata-API-get_specific_risk-example"
+      ]
+    },
+    {
+      "module": "spot-goods",
+      "name": "get_spot_benchmark_price",
+      "callable": "get_spot_benchmark_price",
+      "package": "rqdatac",
+      "source": "services/basic.py",
+      "symbol": "get_spot_benchmark_price",
+      "anchors": [
+        "rqdata-API-get_spot_benchmark_price",
+        "spot-API-get_spot_benchmark_price-params",
+        "spot-API-get_spot_benchmark_price-return",
+        "spot-API-get_spot_benchmark_price-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "all_instruments",
+      "callable": "all_instruments",
+      "package": "rqdatac",
+      "source": "services/basic.py",
+      "symbol": "all_instruments",
+      "anchors": [
+        "rqdata-API-all_instruments_hk",
+        "rqdata-API-all_instruments_hk-params",
+        "rqdata-API-all_instruments_hk-return",
+        "rqdata-API-all_instruments_hk-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "instruments",
+      "callable": "instruments",
+      "package": "rqdatac",
+      "source": "services/basic.py",
+      "symbol": "instruments",
+      "anchors": [
+        "rqdata-API-instruments_hk",
+        "rqdata-API-instruments-hk-params",
+        "rqdata-API-instruments-hk-return",
+        "rqdata-API-instruments_hk-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "get_ex_factor",
+      "callable": "get_ex_factor",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_ex_factor",
+      "anchors": [
+        "rqdata-API-get_ex_factor_hk",
+        "rqdata-API-get_ex_factor_hk-param",
+        "rqdata-API-get_ex_factor_hk-return",
+        "rqdata-API-get_ex_factor_hk-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "get_exchange_rate",
+      "callable": "get_exchange_rate",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_exchange_rate",
+      "anchors": [
+        "rqdata-API-get_exchange_rate_hk",
+        "rqdata-API-get_exchange_rate_hk-params",
+        "rqdata-API-get_exchange_rate_hk-return",
+        "rqdata-API-get_exchange_rate_hk-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "get_shares",
+      "callable": "get_shares",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_shares",
+      "anchors": [
+        "rqdata-API-get_shares_hk",
+        "rqdata-API-get_shares_hk-params",
+        "rqdata-API-get_shares_hk-return",
+        "rqdata-API-get_shares_hk-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "is_suspended",
+      "callable": "is_suspended",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "is_suspended",
+      "anchors": [
+        "rqdata-API-is_suspended_hk",
+        "rqdata-API-is_suspended_hk-params",
+        "rqdata-API-is_suspended_hk-return",
+        "rqdata-API-is_suspended_hk-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "get_industry",
+      "callable": "get_industry",
+      "package": "rqdatac",
+      "source": "services/shenwan.py",
+      "symbol": "get_industry",
+      "anchors": [
+        "rqdata-API-get_industry_hk",
+        "rqdata-API-get_industry_hk-params",
+        "rqdata-API-get_industry_hk-return",
+        "rqdata-API-get_industry_hk-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "get_industry_change",
+      "callable": "get_industry_change",
+      "package": "rqdatac",
+      "source": "services/shenwan.py",
+      "symbol": "get_industry_change",
+      "anchors": [
+        "rqdata-API-get_industry_change_hk",
+        "rqdata-API-get_industry_change_hk-params",
+        "rqdata-API-get_industry_change_hk-return",
+        "rqdata-API-get_industry_change_hk-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "get_instrument_industry",
+      "callable": "get_instrument_industry",
+      "package": "rqdatac",
+      "source": "services/shenwan.py",
+      "symbol": "get_instrument_industry",
+      "anchors": [
+        "rqdata-API-get_instrument_industry_hk",
+        "rqdata-API-get_instrument_industry_hk-params",
+        "rqdata-API-get_instrument_industry_hk-return",
+        "rqdata-API-get_instrument_industry_hk-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "get_industry_mapping",
+      "callable": "get_industry_mapping",
+      "package": "rqdatac",
+      "source": "services/shenwan.py",
+      "symbol": "get_industry_mapping",
+      "anchors": [
+        "rqdata-API-get_industry_mapping_hk",
+        "rqdata-API-get_industry_mapping_hk-params",
+        "rqdata-API-get_industry_mapping_hk-return",
+        "rqdata-API-get_industry_mapping_hk-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "get_turnover_rate",
+      "callable": "get_turnover_rate",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_turnover_rate",
+      "anchors": [
+        "rqdata-API-get_turnover_rate_hk",
+        "rqdata-API-get_turnover_rate_hk-params",
+        "rqdata-API-get_turnover_rate_hk-return",
+        "rqdata-API-get_turnover_rate_hk-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "get_dividend_info",
+      "callable": "get_dividend_info",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_dividend_info",
+      "anchors": [
+        "rqdata-API-get_dividend_info",
+        "rqdata-API-get_dividend_info-params",
+        "rqdata-API-get_dividend_info-return",
+        "rqdata-API-get_dividend_info-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "get_dividend",
+      "callable": "get_dividend",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_dividend",
+      "anchors": [
+        "rqdata-API-get_dividend",
+        "rqdata-API-get_dividend-params",
+        "rqdata-API-financial-tip",
+        "rqdata-API-get_dividend-return",
+        "rqdata-API-get_dividend-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "get_distribution_in_specie",
+      "callable": "hk.get_distribution_in_specie",
+      "package": "rqdatac_hk",
+      "source": "api.py",
+      "symbol": "get_distribution_in_specie",
+      "anchors": [
+        "rqdata-API-get_distribution_in_specie",
+        "rqdata-API-get_distribution_in_specie-params",
+        "rqdata-API-get_distribution_in_specie-return",
+        "rqdata-API-get_distribution_in_specie-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "get_dividend_amount",
+      "callable": "get_dividend_amount",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_dividend_amount",
+      "anchors": [
+        "rqdata-API-get_dividend_amount",
+        "rqdata-API-get_dividend_amount-params",
+        "rqdata-API-get_dividend_amount-return",
+        "rqdata-API-get_dividend_amount-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "get_split",
+      "callable": "get_split",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_split",
+      "anchors": [
+        "rqdata-API-get_split",
+        "rqdata-API-get_split-params",
+        "rqdata-API-get_split-return",
+        "rqdata-API-get_split-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "hk.get_southbound_eligible_secs",
+      "callable": "hk.get_southbound_eligible_secs",
+      "package": "rqdatac_hk",
+      "source": "api.py",
+      "symbol": "get_southbound_eligible_secs",
+      "anchors": [
+        "rqdata-API-get_southbound_eligible_secs_hk",
+        "rqdata-API-get_southbound_eligible_secs_hk-params",
+        "rqdata-API-get_turget_southbound_eligible_secs_hknover_rate_hk-return",
+        "rqdata-API-get_southbound_eligible_secs_hk-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "hk.get_main_shareholder",
+      "callable": "hk.get_main_shareholder",
+      "package": "rqdatac_hk",
+      "source": "api.py",
+      "symbol": "get_main_shareholder",
+      "anchors": [
+        "rqdata-API-hk_get_main_shareholder",
+        "rqdata-API-hk_get_main_shareholder-params",
+        "rqdata-API-hk_get_main_shareholder-return",
+        "rqdata-API-hk_get_main_shareholder-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "get_share_transformation",
+      "callable": "get_share_transformation",
+      "package": "rqdatac",
+      "source": "services/basic.py",
+      "symbol": "get_share_transformation",
+      "anchors": [
+        "rqdata-API-get_share_transformation",
+        "rqdata-API-get_share_transformation-params",
+        "rqdata-API-get_share_transformation-return",
+        "rqdata-API-get_share_transformation-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "get_price",
+      "callable": "get_price",
+      "package": "rqdatac",
+      "source": "services/get_price.py",
+      "symbol": "get_price",
+      "anchors": [
+        "rqdata-API-get_price_hk_function",
+        "rqdata-API-get_price_hk-params",
+        "rqdata-API-get_price_hk-return",
+        "rqdata-API-get_price_hk-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "get_pit_financials_ex",
+      "callable": "get_pit_financials_ex",
+      "package": "rqdatac",
+      "source": "services/financial.py",
+      "symbol": "get_pit_financials_ex",
+      "anchors": [
+        "rqdata-API-get_pit_financials_ex_hk",
+        "rqdata-API-get_pit_financials_ex_hk-params",
+        "rqdata-API-get_pit_financials_ex_hk-return",
+        "rqdata-API-get_pit_financials_ex_hk-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "hk.get_detailed_financial_items",
+      "callable": "hk.get_detailed_financial_items",
+      "package": "rqdatac_hk",
+      "source": "api.py",
+      "symbol": "get_detailed_financial_items",
+      "anchors": [
+        "rqdata-API-hk_get_detailed_financial_items",
+        "rqdata-API-hk_get_detailed_financial_items-params",
+        "rqdata-API-hk_get_detailed_financial_items-return",
+        "rqdata-API-hk_get_detailed_financial_items-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "hk.performance_forecast",
+      "callable": "hk.performance_forecast",
+      "package": "rqdatac_hk",
+      "source": "api.py",
+      "symbol": "performance_forecast",
+      "anchors": [
+        "rqdata-API-hk_performance_forecast",
+        "rqdata-API-hk_performance_forecast-params",
+        "rqdata-API-hk_performance_forecast-return",
+        "rqdata-API-hk_performance_forecast-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "get_factor",
+      "callable": "get_factor",
+      "package": "rqdatac",
+      "source": "services/factor.py",
+      "symbol": "get_factor",
+      "anchors": [
+        "rqdata-API-get_factor_hk",
+        "rqdata-API-get_factor_hk-params",
+        "rqdata-API-get_factor_hk-return",
+        "rqdata-API-get_factor_hk-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "get_all_factor_names",
+      "callable": "get_all_factor_names",
+      "package": "rqdatac",
+      "source": "services/factor.py",
+      "symbol": "get_all_factor_names",
+      "anchors": [
+        "rqdata-API-get_all_factor_names_hk",
+        "rqdata-API-get_all_factor_names_hk-params",
+        "rqdata-API-get_all_factor_names_hk-return",
+        "rqdata-API-get_all_factor_names_hk-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "hk.get_announcement",
+      "callable": "hk.get_announcement",
+      "package": "rqdatac_hk",
+      "source": "api.py",
+      "symbol": "get_announcement",
+      "anchors": [
+        "rqdata-API-hk_get-announcement",
+        "rqdata-API-hk_get-announcement-params",
+        "rqdata-API-hk_get-announcement-return",
+        "rqdata-API-hk_get-announcement-example"
+      ]
+    },
+    {
+      "module": "stock-hk",
+      "name": "hk.get_stock_connect",
+      "callable": "hk.get_stock_connect",
+      "package": "rqdatac_hk",
+      "source": "api.py",
+      "symbol": "get_stock_connect",
+      "anchors": [
+        "rqdata-API-get_stock_connect_hk",
+        "rqdata-API-get_stock_connect_hk-params",
+        "rqdata-API-get_stock_connect_hk-return",
+        "rqdata-API-get_stock_connect_hk-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_pit_financials_ex",
+      "callable": "get_pit_financials_ex",
+      "package": "rqdatac",
+      "source": "services/financial.py",
+      "symbol": "get_pit_financials_ex",
+      "anchors": [
+        "rqdata-API-get_pit_financials_ex",
+        "rqdata-API-get_pit_financials_ex-params",
+        "rqdata-API-get_pit_financials-return_ex",
+        "rqdata-API-get_pit_financials_ex-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "current_performance",
+      "callable": "current_performance",
+      "package": "rqdatac",
+      "source": "services/financial.py",
+      "symbol": "current_performance",
+      "anchors": [
+        "rqdata-API-current_performance",
+        "rqdata-API-current_performance-params",
+        "rqdata-API-current_performance-return",
+        "rqdata-API-current_performance-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "performance_forecast",
+      "callable": "performance_forecast",
+      "package": "rqdatac",
+      "source": "services/financial.py",
+      "symbol": "performance_forecast",
+      "anchors": [
+        "rqdata-API-performance_forecast",
+        "rqdata-API-performance_forecast-params",
+        "rqdata-API-performance_forecast-return",
+        "rqdata-API-performance_forecast-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_factor",
+      "callable": "get_factor",
+      "package": "rqdatac",
+      "source": "services/factor.py",
+      "symbol": "get_factor",
+      "anchors": [
+        "rqdata-API-get_factor",
+        "rqdata-API-get_factor-params",
+        "rqdata-API-get_factor-return",
+        "rqdata-API-get_factor-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_all_factor_names",
+      "callable": "get_all_factor_names",
+      "package": "rqdatac",
+      "source": "services/factor.py",
+      "symbol": "get_all_factor_names",
+      "anchors": [
+        "rqdata-API-get_all_factor_names",
+        "rqdata-API-get_all_factor_names-params",
+        "rqdata-API-get_all_factor_names-return",
+        "rqdata-API-get_all_factor_names-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_share_transformation",
+      "callable": "get_share_transformation",
+      "package": "rqdatac",
+      "source": "services/basic.py",
+      "symbol": "get_share_transformation",
+      "anchors": [
+        "rqdata-API-get_share_transformation",
+        "rqdata-API-get_share_transformation-params",
+        "rqdata-API-get_share_transformation-return",
+        "rqdata-API-get_share_transformation-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "sector",
+      "callable": "sector",
+      "package": "rqdatac",
+      "source": "services/basic.py",
+      "symbol": "sector",
+      "anchors": [
+        "rqdata-API-sector",
+        "rqdata-API-sector-params",
+        "rqdata-API-sector-category",
+        "rqdata-API-sector-return",
+        "rqdata-API-sector-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "industry",
+      "callable": "industry",
+      "package": "rqdatac",
+      "source": "services/basic.py",
+      "symbol": "industry",
+      "anchors": [
+        "rqdata-API-industry",
+        "rqdata-API-industry-params",
+        "rqdata-API-industry-category",
+        "rqdata-API-industry-return",
+        "rqdata-API-industry-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_concept_list",
+      "callable": "get_concept_list",
+      "package": "rqdatac",
+      "source": "services/concept.py",
+      "symbol": "get_concept_list",
+      "anchors": [
+        "rqdata-API-concept_list",
+        "rqdata-API-concept_list-params",
+        "concept-API-concept_list-return",
+        "concept-API-concept_list-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_concept",
+      "callable": "get_concept",
+      "package": "rqdatac",
+      "source": "services/concept.py",
+      "symbol": "get_concept",
+      "anchors": [
+        "rqdata-API-get-concept",
+        "rqdata-API-get-concept-params",
+        "rqdata-API-get-concept-return",
+        "rqdata-API-get-concept-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_stock_concept",
+      "callable": "get_stock_concept",
+      "package": "rqdatac",
+      "source": "services/concept.py",
+      "symbol": "get_stock_concept",
+      "anchors": [
+        "rqdata-API-get_stock_concept",
+        "rqdata-API-get_stock_concept-params",
+        "rqdata-API-get_stock_concept-return",
+        "rqdata-API-get_stock_concept-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_industry_mapping",
+      "callable": "get_industry_mapping",
+      "package": "rqdatac",
+      "source": "services/shenwan.py",
+      "symbol": "get_industry_mapping",
+      "anchors": [
+        "rqdata-API-get-industry-mapping",
+        "rqdata-API-get-industry-mapping-params",
+        "rqdata-API-get-industry-mapping-return",
+        "rqdata-API-get-industry-mapping-sampels"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_industry",
+      "callable": "get_industry",
+      "package": "rqdatac",
+      "source": "services/shenwan.py",
+      "symbol": "get_industry",
+      "anchors": [
+        "rqdata-API-get-industry",
+        "rqdata-API-get-industry-params",
+        "rqdata-API-get-industry-return",
+        "rqdata-API-get-industry-sampels"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_industry_change",
+      "callable": "get_industry_change",
+      "package": "rqdatac",
+      "source": "services/shenwan.py",
+      "symbol": "get_industry_change",
+      "anchors": [
+        "rqdata-API-get-industry-change",
+        "rqdata-API-get-industry-change-params",
+        "rqdata-API-get-industry-change-return",
+        "rqdata-API-get-industry-change-sampels"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_instrument_industry",
+      "callable": "get_instrument_industry",
+      "package": "rqdatac",
+      "source": "services/shenwan.py",
+      "symbol": "get_instrument_industry",
+      "anchors": [
+        "rqdata-API-get-instrument-industry-stockmod",
+        "rqdata-API-get-instrument-industry-params-stockmod",
+        "rqdata-API-get-instrument-industry-return-stockmod",
+        "rqdata-API-get-instrument-industry-sampels-stockmod"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_turnover_rate",
+      "callable": "get_turnover_rate",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_turnover_rate",
+      "anchors": [
+        "rqdata-API-get_turnover_rate",
+        "rqdata-API-get_turnover_rate-params",
+        "rqdata-API-get_turnover_rate-return",
+        "rqdata-API-get_turnover_rate-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_dividend_info",
+      "callable": "get_dividend_info",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_dividend_info",
+      "anchors": [
+        "rqdata-API-get_dividend_info",
+        "rqdata-API-get_dividend_info-params",
+        "rqdata-API-get_dividend_info-return",
+        "rqdata-API-get_dividend_info-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_dividend",
+      "callable": "get_dividend",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_dividend",
+      "anchors": [
+        "rqdata-API-get_dividend",
+        "rqdata-API-financial-tip",
+        "rqdata-API-get_dividend-params",
+        "rqdata-API-get_dividend-return",
+        "rqdata-API-get_dividend-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_dividend_amount",
+      "callable": "get_dividend_amount",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_dividend_amount",
+      "anchors": [
+        "rqdata-API-get_dividend_amount",
+        "rqdata-API-get_dividend_amount-params",
+        "rqdata-API-get_dividend_amount-return",
+        "rqdata-API-get_dividend_amount-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_split",
+      "callable": "get_split",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_split",
+      "anchors": [
+        "rqdata-API-get_split",
+        "rqdata-API-get_split-params",
+        "rqdata-API-get_split-return",
+        "rqdata-API-get_split-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_ex_factor",
+      "callable": "get_ex_factor",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_ex_factor",
+      "anchors": [
+        "rqdata-API-get_ex_factor",
+        "rqdata-API-get_ex_factor-param",
+        "rqdata-API-get_ex_factor-return",
+        "rqdata-API-get_ex_factor-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "is_suspended",
+      "callable": "is_suspended",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "is_suspended",
+      "anchors": [
+        "rqdata-API-is_suspended",
+        "rqdata-API-is_suspended-params",
+        "rqdata-API-is_suspended-return",
+        "rqdata-API-is_suspended-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "is_st_stock",
+      "callable": "is_st_stock",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "is_st_stock",
+      "anchors": [
+        "rqdata-API-is_st_stock",
+        "rqdata-API-is_st_stock-params",
+        "rqdata-API-is_st_stock-return",
+        "rqdata-API-is_st_stock-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_shares",
+      "callable": "get_shares",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_shares",
+      "anchors": [
+        "rqdata-API-get_shares",
+        "rqdata-API-get_shares-params",
+        "rqdata-API-get_shares-return",
+        "rqdata-API-get_shares-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_main_shareholder",
+      "callable": "get_main_shareholder",
+      "package": "rqdatac",
+      "source": "services/basic.py",
+      "symbol": "get_main_shareholder",
+      "anchors": [
+        "rqdata-API-get_main_shareholder",
+        "rqdata-API-get_main_shareholder-params",
+        "rqdata-API-get_main_shareholder-return",
+        "rqdata-API-get_main_shareholder-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_private_placement",
+      "callable": "get_private_placement",
+      "package": "rqdatac",
+      "source": "services/basic.py",
+      "symbol": "get_private_placement",
+      "anchors": [
+        "rqdata-API-get_private_placement",
+        "rqdata-API-get_private_placement-params",
+        "rqdata-API-get_private_placement-return",
+        "rqdata-API-get_private_placement-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_allotment",
+      "callable": "get_allotment",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_allotment",
+      "anchors": [
+        "rqdata-API-get-allotment",
+        "rqdata-API-get_allotment-params",
+        "rqdata-API-get-allotment-return",
+        "rqdata-API-get-allotment-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_block_trade",
+      "callable": "get_block_trade",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_block_trade",
+      "anchors": [
+        "rqdata-API-get-block-trade",
+        "rqdata-API-get_block_trade-params",
+        "rqdata-API-get_block_trade-return",
+        "rqdata-API-get_block_trade-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_special_treatment_info",
+      "callable": "get_special_treatment_info",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_special_treatment_info",
+      "anchors": [
+        "rqdata-API-get-special-treatment-info",
+        "rqdata-API-get-special-treatment-info-params",
+        "rqdata-API-get-special-treatment-info-return",
+        "rqdata-API-get-special-treatment-info-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_status_change_reason",
+      "callable": "get_status_change_reason",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_status_change_reason",
+      "anchors": [
+        "rqdata-API-get_status_change_reason",
+        "rqdata-API-get_status_change_reason-params",
+        "rqdata-API-get_status_change_reason-return",
+        "rqdata-API-get_status_change_reason-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_holder_number",
+      "callable": "get_holder_number",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_holder_number",
+      "anchors": [
+        "rqdata-API-get_holder_number",
+        "rqdata-API-get_holder_number-params",
+        "rqdata-API-get_holder_number-return",
+        "rqdata-API-get_holder_number-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_abnormal_stocks",
+      "callable": "get_abnormal_stocks",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_abnormal_stocks",
+      "anchors": [
+        "rqdata-API-get_abnormal_stocks",
+        "rqdata-API-get_abnormal_stocks-params",
+        "rqdata-API-get_abnormal_stocks-return",
+        "rqdata-API-get_abnormal_stocks-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_abnormal_stocks_detail",
+      "callable": "get_abnormal_stocks_detail",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_abnormal_stocks_detail",
+      "anchors": [
+        "rqdata-API-get_abnormal_stocks_detail",
+        "rqdata-API-get_abnormal_stocks_detail-params",
+        "rqdata-API-get_abnormal_stocks_detail-return",
+        "rqdata-API-get_abnormal_stocks_detail-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_buy_back",
+      "callable": "get_buy_back",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_buy_back",
+      "anchors": [
+        "rqdata-API-get-buy-back",
+        "rqdata-API-get-buy-back-params",
+        "rqdata-API-get-buy-back-return",
+        "rqdata-API-get-buy-back-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_capital_flow",
+      "callable": "get_capital_flow",
+      "package": "rqdatac",
+      "source": "services/get_capital_flow.py",
+      "symbol": "get_capital_flow",
+      "anchors": [
+        "rqdata-API-get_capital_flow",
+        "rqdata-API-get_capital_flow-params",
+        "rqdata-API-get_capital_flow-return",
+        "rqdata-API-get_capital_flow-tip",
+        "rqdata-API-get_capital_flow-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "current_capital_flow_minute",
+      "callable": "current_capital_flow_minute",
+      "package": "rqdatac",
+      "source": "services/get_capital_flow.py",
+      "symbol": "current_capital_flow_minute",
+      "anchors": [
+        "rqdata-API-current_capital_flow_minute",
+        "rqdata-API-current_capital_flow_minute-params",
+        "rqdata-API-current_capital_flow_minute-return",
+        "rqdata-API-current_capital_flow_minute-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_securities_margin",
+      "callable": "get_securities_margin",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_securities_margin",
+      "anchors": [
+        "rqdata-API-get_securities_margin",
+        "rqdata-API-get_securities_margin-params",
+        "rqdata-API-get_securities_margin-return",
+        "rqdata-API-get_securities_margin-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_margin_stocks",
+      "callable": "get_margin_stocks",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_margin_stocks",
+      "anchors": [
+        "rqdata-API-get_margin_stocks",
+        "rqdata-API-get_margin_stocks-params",
+        "rqdata-API-get_margin_stocks-return",
+        "rqdata-API-get_margin_stocks-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_eligible_securities_margin",
+      "callable": "get_eligible_securities_margin",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_eligible_securities_margin",
+      "anchors": [
+        "rqdata-API-get_eligible_securities_margin",
+        "rqdata-API-get_eligible_securities_margin-params",
+        "rqdata-API-get_eligible_securities_margin-return",
+        "rqdata-API-get_eligible_securities_margin-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_margin_haircut",
+      "callable": "get_margin_haircut",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_margin_haircut",
+      "anchors": [
+        "rqdata-API-get_margin_haircut",
+        "rqdata-API-get_margin_haircut-params",
+        "rqdata-API-get_margin_haircut-return",
+        "rqdata-API-get_margin_haircut-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_margin_collateral_summary",
+      "callable": "get_margin_collateral_summary",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_margin_collateral_summary",
+      "anchors": [
+        "rqdata-API-get_margin_collateral_summary",
+        "rqdata-API-get_margin_collateral_summary-params",
+        "rqdata-API-get_margin_collateral_summary-return",
+        "rqdata-API-get_margin_collateral_summary-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_margin_collateral_stocks",
+      "callable": "get_margin_collateral_stocks",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_margin_collateral_stocks",
+      "anchors": [
+        "rqdata-API-get_margin_collateral_stocks",
+        "rqdata-API-get_margin_collateral_stocks-params",
+        "rqdata-API-get_margin_collateral_stocks-return",
+        "rqdata-API-get_margin_collateral_stocks-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_stock_connect",
+      "callable": "get_stock_connect",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_stock_connect",
+      "anchors": [
+        "rqdata-API-get_stock_connect",
+        "rqdata-API-get_stock_connect-params",
+        "rqdata-API-get_stock_connect-return",
+        "rqdata-API-get_stock_connect-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "current_stock_connect_quota",
+      "callable": "current_stock_connect_quota",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "current_stock_connect_quota",
+      "anchors": [
+        "rqdata-API-current_stock_connect_quota",
+        "rqdata-API-current_stock_connect_quota-params",
+        "rqdata-API-current_stock_connect_quota-return",
+        "rqdata-API-current_stock_connect_quota-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_stock_connect_quota",
+      "callable": "get_stock_connect_quota",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_stock_connect_quota",
+      "anchors": [
+        "rqdata-API-get_stock_connect_quota",
+        "rqdata-API-get_stock_connect_quota-params",
+        "rqdata-API-get_stock_connect_quota-return",
+        "rqdata-API-get_stock_connect_quota-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_incentive_plan",
+      "callable": "get_incentive_plan",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_incentive_plan",
+      "anchors": [
+        "rqdata-API-get-incentive-plan",
+        "rqdata-API-get-incentive-plan-params",
+        "rqdata-API-get-incentive-plan-return",
+        "rqdata-API-get-incentive-plan-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_investor_ra",
+      "callable": "get_investor_ra",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_investor_ra",
+      "anchors": [
+        "rqdata-API-get-investor-ra",
+        "rqdata-API-get-investor-ra-params",
+        "rqdata-API-get-investor-ra-return",
+        "rqdata-API-get-investor-ra-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_announcement",
+      "callable": "get_announcement",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_announcement",
+      "anchors": [
+        "rqdata-API-get-announcement",
+        "rqdata-API-get-announcement-params",
+        "rqdata-API-get-announcement-return",
+        "rqdata-API-get-announcement-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_audit_opinion",
+      "callable": "get_audit_opinion",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_audit_opinion",
+      "anchors": [
+        "rqdata-API-get-audit-opinion",
+        "rqdata-API-get-audit-opinion-params",
+        "rqdata-API-get-audit-opinion-type",
+        "rqdata-API-get-audit-opinion-return",
+        "rqdata-API-get-audit-opinion-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_restricted_shares",
+      "callable": "get_restricted_shares",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_restricted_shares",
+      "anchors": [
+        "rqdata-API-get_restricted_shares",
+        "rqdata-API-get_restricted_shares-params",
+        "rqdata-API-get_restricted_shares-return",
+        "rqdata-API-get_restricted_shares-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_staff_count",
+      "callable": "get_staff_count",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_staff_count",
+      "anchors": [
+        "rqdata-API-get_staff_count",
+        "rqdata-API-get_staff_count-params",
+        "rqdata-API-get_staff_count-return",
+        "rqdata-API-get_staff_count-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_leader_shares_change",
+      "callable": "get_leader_shares_change",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_leader_shares_change",
+      "anchors": [
+        "rqdata-API-get_leader_shares_change",
+        "rqdata-API-get_leader_shares_change-params",
+        "rqdata-API-get_leader_shares_change-return",
+        "rqdata-API-get_leader_shares_change-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_forecast_report_date",
+      "callable": "get_forecast_report_date",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_forecast_report_date",
+      "anchors": [
+        "rqdata-API-get_forecast_report_date",
+        "rqdata-API-get_forecast_report_date-params",
+        "rqdata-API-get_forecast_report_date-return",
+        "rqdata-API-get_forecast_report_date-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_investor_qa",
+      "callable": "get_investor_qa",
+      "package": "rqdatac",
+      "source": "services/stock_status.py",
+      "symbol": "get_investor_qa",
+      "anchors": [
+        "rqdata-API-get_investor_qa",
+        "rqdata-API-get_investor_qa-params",
+        "rqdata-API-get_investor_qa-return",
+        "rqdata-API-get_investor_qa-example"
+      ]
+    },
+    {
+      "module": "stock-mod",
+      "name": "get_insider_trading",
+      "callable": "get_insider_trading",
+      "package": "rqdatac",
+      "source": "services/market_data.py",
+      "symbol": "get_insider_trading",
+      "anchors": [
+        "rqdata-API-get_insider_trading",
+        "rqdata-API-get_insider_trading-params",
+        "rqdata-API-get_insider_trading-return",
+        "rqdata-API-get_insider_trading-example"
+      ]
+    },
+    {
+      "module": "convertible-mod",
+      "name": "convertible.rating",
+      "callable": "convertible.rating",
+      "package": "rqdatac",
+      "source": "services/convertible.py",
+      "symbol": "rating",
+      "anchors": []
+    },
+    {
+      "module": "convertible-mod",
+      "name": "convertible.get_latest_rating",
+      "callable": "convertible.get_latest_rating",
+      "package": "rqdatac",
+      "source": "services/convertible.py",
+      "symbol": "get_latest_rating",
+      "anchors": []
+    }
+  ],
+  "excluded_apis": {
+    "econ.get_factors": "原官方 API 文档标题明确标注“即将废弃”。",
+    "fund.get_etf_cash_components": "原官方 API 文档标题明确标注“即将废弃”。",
+    "fund.get_etf_components": "原官方 API 文档标题明确标注“即将废弃”。"
+  }
+}

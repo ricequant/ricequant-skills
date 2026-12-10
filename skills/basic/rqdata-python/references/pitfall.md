@@ -1,17 +1,17 @@
-# RQData API常见错误使用陷阱（以及正确使用方式）
+# 常见问题
 
-## 1. 未验证合约代码是否符合 Ricequant 规范
+| 现象 | 处理 |
+| --- | --- |
+| `ModuleNotFoundError: rqdatac` | 核对实际执行端及解释器；桌面包缺依赖由构建或环境管理流程修复，不自动修改主环境。 |
+| 初始化失败 | 检查执行端 RQDATAC2_CONF / RQDATAC_CONF 是否可见，再定位配置、服务端地址与网络；不直接判断许可证过期。 |
+| API 权限不足 | 指明不可用数据集；换用有权限且含义相符的接口需说明，不能捏造结果。 |
+| `AttributeError`、未知参数 | 重读对应 Python API 定义，并核对安装的 rqdatac 版本；索引只是导航。 |
+| 空结果 | 检查交易日、代码有效期、上市/到期时间、市场和日期范围；与零值区分。 |
+| 本地未覆盖接口 | 先搜索静态 API 索引，必要时查官方文档并说明缺口；通过宿主更新 Skill，不在会话中重新生成文档。 |
+| 需要宏观或财务因子名称 | 直接检索随包 JSONL，见 [本地因子清单](factors/index.md)；不重复下载或转换 Excel。 |
 
-```python
-df = rqdatac.get_price('600000', start_date='20230101', end_date='20230110')
-```
+裸代码如 `600000` 不代表已经核实了交易所；按真实资产查询取得完整 order_book_id。期货连续/主力代码与具体合约不同，不能互换。
 
-## 2. 交易日历未使用RQData API
+交易日历使用文档中的 `get_trading_dates` 等实际接口，不臆造 `get_trading_calendar`；交易日、自然日、夜盘交易日归属和分钟时间戳需按对应接口说明处理。
 
-错误代码：
-
-```python
-trading_dates = rqdatac.get_trading_calendar('SSE', start_date='2025-12-01', end_date='2025-12-31')
-```
-
-正确方式：查阅合约查询相关API文档，发现应该使用`get_trading_dates`API
+不要把例行 `auth status`、`--check-license` 或额外探测查询加入每次调用。简单的一次性查询优先 CLI；Python 查询脚本在自身进程初始化一次后复用。

@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "builder": "tools/build_rqdata_factor_lists.py",
+  "macro_count": 4006,
+  "macro_unique_names": 4006,
+  "financial_count": 627,
+  "financial_unique_names": 627,
+  "financial_categories": {
+    "估值有关指标": 38,
+    "经营衍生指标": 94,
+    "现金流衍生指标": 26,
+    "财务衍生指标": 124,
+    "增长衍生指标": 33,
+    "利润表": 91,
+    "资产负债表": 151,
+    "现金流量表": 70
+  },
+  "sources": [
+    {
+      "file": "source/macro-factors.xlsx",
+      "url": "https://assets.ricequant.com/vendor/rqdata/econ_get_factors.xlsx",
+      "sha256": "6de51e7b19cda8c50aeba8762568b42141eb999093c8fc7ca233097468ad19e9",
+      "sheet_counts": {
+        "Sheet1": 4006
+      }
+    },
+    {
+      "file": "source/financial-factors.xlsx",
+      "url": "https://assets.ricequant.com/vendor/rqdata/衍生财务指标.xlsx",
+      "sha256": "030b5edccecf1895f5c177f1ae9a638bf134e5b13f49ed19514a23ad7de9ee3e",
+      "sheet_counts": {
+        "估值有关指标": 38,
+        "经营衍生指标": 94,
+        "现金流衍生指标": 26,
+        "财务衍生指标": 124,
+        "增长衍生指标": 33
+      }
+    },
+    {
+      "file": "source/income-statement.xlsx",
+      "url": "https://assets.ricequant.com/vendor/rqdata/利润表.xlsx",
+      "sha256": "8e2aad2551efce2f5f8cf7b26c42349a8e952c08655db5a889f4dcea0dd32936",
+      "sheet_counts": {
+        "Table1": 91
+      }
+    },
+    {
+      "file": "source/balance-sheet.xlsx",
+      "url": "https://assets.ricequant.com/vendor/rqdata/资产负债表.xlsx",
+      "sha256": "4c09853386985bb905a49debd6a29656a6ad07ba8b9b725e7fd8c2b01a0ca4da",
+      "sheet_counts": {
+        "Table1": 151
+      }
+    },
+    {
+      "file": "source/cash-flow-statement.xlsx",
+      "url": "https://assets.ricequant.com/vendor/rqdata/现金流量表.xlsx",
+      "sha256": "4bd4698a74d45e64dc495d68b161920b841bc79bee836bfded4331fe823203b2",
+      "sheet_counts": {
+        "Table1": 70
+      }
+    }
+  ]
+}
