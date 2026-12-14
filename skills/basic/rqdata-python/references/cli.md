@@ -13,6 +13,7 @@ rqdata call get_trading_dates --payload '{"start_date":"20260101","end_date":"20
 - 语法为 `rqdata call <method> --payload '<JSON对象>'`。`method` 使用 HTTP 服务端方法名，通常对应 Python 接口名（如 `all_instruments`、`futures.get_dominant`），不带导入前缀 `rqdatac.`；不能据此调用纯本地 Python 类或对象方法。
 - 不受专用命令清单限制；没有 `stock ...` 等专用命令时，简单一次性查询仍可用 `call`，不必因此改写成 Python 脚本。服务端是否提供该方法、账户是否有权限，以实际接口为准。
 - **call 原样传参**：不进行 API Schema 校验、日期转换或默认值注入。查 [本地 API 文档](api-index.md) 确认签名，再按 HTTP 接口需要组织 JSON；不能把 Python 对象或省略的专用命令参数假定为可直接使用。日期优先使用上例已明确的 `YYYYMMDD` 字符串，特殊格式按对应接口确认。
+- **`get_price` 单次请求只查同一标的类型**：例如可以同时查多只股票。股票、ETF、指数等混合查询时，按标的类型拆成多次调用。此规则适用于 `rqdata call get_price` 和调用该接口的专用行情命令。
 - `--payload` 可省略，默认 `{}`；即使无参数，也建议显式写 `{}` 以便复查。方法名通过位置参数传入，不放进 payload 的 `m` 字段；`method` 则可作为正常业务参数，不是调用 API 名称的字段。
 - 输出格式可通过 `--format` 选择：`ndjson`（默认）、`json`、`csv` 或 `raw`。
 - 通过程序执行时使用参数数组传递 JSON，不拼接 shell 命令，也不把凭证写入参数。
